@@ -1,0 +1,601 @@
+id,target,block,method_family,curated_stratum,protocol,clash_gain,lddt_gain,joint_gain,conflicting,angle_safe,both_angle_safe,beyond005,accuracy_all,joint_three,angle_up,mae_up
+PZ16a_3dRNAAS2_1,PZ16a,PZ16,fragment assembly,assembly,qrnas,False,False,False,False,False,False,False,False,False,True,True
+PZ16a_3dRNAAS2_1,PZ16a,PZ16,fragment assembly,assembly,standard,False,False,False,False,False,False,False,False,False,True,False
+PZ16a_3dRNAAS2_1,PZ16a,PZ16,fragment assembly,assembly,vacuum,False,False,False,False,False,False,False,False,False,True,True
+PZ16a_3dRNAAS2_1,PZ16a,PZ16,fragment assembly,assembly,obc2,False,True,False,False,False,False,False,False,False,False,False
+PZ16a_Chen_1,PZ16a,PZ16,human-guided,mixed workflow,qrnas,False,False,False,False,False,False,False,False,False,True,True
+PZ16a_Chen_1,PZ16a,PZ16,human-guided,mixed workflow,standard,False,False,False,False,False,False,False,False,False,False,False
+PZ16a_Chen_1,PZ16a,PZ16,human-guided,mixed workflow,vacuum,False,False,False,False,False,False,False,False,False,True,True
+PZ16a_Chen_1,PZ16a,PZ16,human-guided,mixed workflow,obc2,False,True,False,False,False,False,False,True,False,False,False
+PZ16a_Lee_1,PZ16a,PZ16,unclassified,unverified,qrnas,False,True,False,False,False,False,False,False,False,True,True
+PZ16a_Lee_1,PZ16a,PZ16,unclassified,unverified,standard,False,False,False,False,False,False,False,False,False,True,False
+PZ16a_Lee_1,PZ16a,PZ16,unclassified,unverified,vacuum,False,False,False,False,False,False,False,False,False,True,True
+PZ16a_Lee_1,PZ16a,PZ16,unclassified,unverified,obc2,False,False,False,False,False,False,False,False,False,True,True
+PZ16a_RNAComposerAS1_1,PZ16a,PZ16,fragment assembly,assembly,qrnas,True,False,False,True,False,False,False,False,False,True,True
+PZ16a_RNAComposerAS1_1,PZ16a,PZ16,fragment assembly,assembly,standard,False,False,False,False,False,False,False,False,False,False,True
+PZ16a_RNAComposerAS1_1,PZ16a,PZ16,fragment assembly,assembly,vacuum,True,False,False,True,False,False,False,False,False,True,True
+PZ16a_RNAComposerAS1_1,PZ16a,PZ16,fragment assembly,assembly,obc2,True,True,True,False,False,False,True,True,True,True,True
+PZ16a_RNAComposerAS2_1,PZ16a,PZ16,fragment assembly,assembly,qrnas,True,False,False,True,False,False,False,False,False,True,True
+PZ16a_RNAComposerAS2_1,PZ16a,PZ16,fragment assembly,assembly,standard,False,False,False,False,False,False,False,False,False,False,True
+PZ16a_RNAComposerAS2_1,PZ16a,PZ16,fragment assembly,assembly,vacuum,True,False,False,True,False,False,False,False,False,True,True
+PZ16a_RNAComposerAS2_1,PZ16a,PZ16,fragment assembly,assembly,obc2,True,True,True,False,False,False,True,True,True,True,True
+PZ16a_RW3DAS1_1,PZ16a,PZ16,fragment assembly,assembly,qrnas,True,False,False,True,False,False,False,False,False,True,True
+PZ16a_RW3DAS1_1,PZ16a,PZ16,fragment assembly,assembly,standard,False,True,False,False,False,False,False,False,False,False,True
+PZ16a_RW3DAS1_1,PZ16a,PZ16,fragment assembly,assembly,vacuum,False,False,False,False,False,False,False,False,False,True,True
+PZ16a_RW3DAS1_1,PZ16a,PZ16,fragment assembly,assembly,obc2,True,True,True,False,False,False,False,False,False,True,True
+PZ16a_RW3DAS2_1,PZ16a,PZ16,fragment assembly,assembly,qrnas,True,False,False,True,False,False,False,False,False,True,True
+PZ16a_RW3DAS2_1,PZ16a,PZ16,fragment assembly,assembly,standard,False,True,False,False,False,False,False,False,False,True,True
+PZ16a_RW3DAS2_1,PZ16a,PZ16,fragment assembly,assembly,vacuum,True,False,False,True,False,False,False,False,False,True,True
+PZ16a_RW3DAS2_1,PZ16a,PZ16,fragment assembly,assembly,obc2,True,True,True,False,False,False,True,True,True,True,True
+PZ16a_SimRNAAS1_1,PZ16a,PZ16,physics,SimRNA,qrnas,True,True,True,False,False,False,False,False,False,True,True
+PZ16a_SimRNAAS1_1,PZ16a,PZ16,physics,SimRNA,standard,False,True,False,False,False,False,False,False,False,False,True
+PZ16a_SimRNAAS1_1,PZ16a,PZ16,physics,SimRNA,vacuum,True,False,False,True,False,False,False,False,False,True,False
+PZ16a_SimRNAAS1_1,PZ16a,PZ16,physics,SimRNA,obc2,True,True,True,False,True,True,True,False,False,False,False
+PZ16a_SimRNAAS2_1,PZ16a,PZ16,physics,SimRNA,qrnas,True,True,True,False,False,False,False,False,False,True,True
+PZ16a_SimRNAAS2_1,PZ16a,PZ16,physics,SimRNA,standard,False,True,False,False,False,False,False,False,False,False,False
+PZ16a_SimRNAAS2_1,PZ16a,PZ16,physics,SimRNA,vacuum,True,False,False,True,False,False,False,False,False,True,False
+PZ16a_SimRNAAS2_1,PZ16a,PZ16,physics,SimRNA,obc2,True,True,True,False,False,False,True,False,False,True,False
+PZ16b_3dRNAAS2_1,PZ16b,PZ16,fragment assembly,assembly,qrnas,False,False,False,False,False,False,False,False,False,True,True
+PZ16b_3dRNAAS2_1,PZ16b,PZ16,fragment assembly,assembly,standard,False,False,False,False,False,False,False,False,False,False,True
+PZ16b_3dRNAAS2_1,PZ16b,PZ16,fragment assembly,assembly,vacuum,True,False,False,True,False,False,False,False,False,True,False
+PZ16b_3dRNAAS2_1,PZ16b,PZ16,fragment assembly,assembly,obc2,True,True,True,False,True,True,False,False,False,False,False
+PZ16b_Chen_1,PZ16b,PZ16,human-guided,mixed workflow,qrnas,False,True,False,False,False,False,False,True,False,True,True
+PZ16b_Chen_1,PZ16b,PZ16,human-guided,mixed workflow,standard,False,False,False,False,False,False,False,False,False,True,True
+PZ16b_Chen_1,PZ16b,PZ16,human-guided,mixed workflow,vacuum,False,False,False,False,False,False,False,False,False,True,True
+PZ16b_Chen_1,PZ16b,PZ16,human-guided,mixed workflow,obc2,False,True,False,False,False,False,False,True,False,False,False
+PZ16b_Lee_1,PZ16b,PZ16,unclassified,unverified,qrnas,False,True,False,False,False,False,False,False,False,True,True
+PZ16b_Lee_1,PZ16b,PZ16,unclassified,unverified,standard,False,True,False,False,False,False,False,False,False,True,False
+PZ16b_Lee_1,PZ16b,PZ16,unclassified,unverified,vacuum,False,False,False,False,False,False,False,False,False,True,True
+PZ16b_Lee_1,PZ16b,PZ16,unclassified,unverified,obc2,False,False,False,False,False,False,False,False,False,True,True
+PZ16b_RNAComposerAS1_1,PZ16b,PZ16,fragment assembly,assembly,qrnas,True,True,True,False,False,False,False,False,False,True,True
+PZ16b_RNAComposerAS1_1,PZ16b,PZ16,fragment assembly,assembly,standard,True,False,False,True,False,False,False,False,False,False,False
+PZ16b_RNAComposerAS1_1,PZ16b,PZ16,fragment assembly,assembly,vacuum,True,False,False,True,False,False,False,False,False,True,True
+PZ16b_RNAComposerAS1_1,PZ16b,PZ16,fragment assembly,assembly,obc2,True,True,True,False,False,False,True,True,True,True,True
+PZ16b_RNAComposerAS2_1,PZ16b,PZ16,fragment assembly,assembly,qrnas,True,False,False,True,False,False,False,False,False,True,True
+PZ16b_RNAComposerAS2_1,PZ16b,PZ16,fragment assembly,assembly,standard,False,False,False,False,False,False,False,False,False,False,True
+PZ16b_RNAComposerAS2_1,PZ16b,PZ16,fragment assembly,assembly,vacuum,True,False,False,True,False,False,False,False,False,True,True
+PZ16b_RNAComposerAS2_1,PZ16b,PZ16,fragment assembly,assembly,obc2,True,True,True,False,False,False,True,True,True,True,True
+PZ16b_RW3DAS1_1,PZ16b,PZ16,fragment assembly,assembly,qrnas,True,False,False,True,False,False,False,False,False,True,True
+PZ16b_RW3DAS1_1,PZ16b,PZ16,fragment assembly,assembly,standard,True,False,False,True,False,False,False,False,False,False,True
+PZ16b_RW3DAS1_1,PZ16b,PZ16,fragment assembly,assembly,vacuum,True,False,False,True,False,False,False,False,False,True,True
+PZ16b_RW3DAS1_1,PZ16b,PZ16,fragment assembly,assembly,obc2,True,True,True,False,False,False,True,True,True,True,True
+PZ16b_RW3DAS2_1,PZ16b,PZ16,fragment assembly,assembly,qrnas,True,False,False,True,False,False,False,False,False,True,True
+PZ16b_RW3DAS2_1,PZ16b,PZ16,fragment assembly,assembly,standard,False,False,False,False,False,False,False,False,False,False,True
+PZ16b_RW3DAS2_1,PZ16b,PZ16,fragment assembly,assembly,vacuum,True,False,False,True,False,False,False,False,False,True,True
+PZ16b_RW3DAS2_1,PZ16b,PZ16,fragment assembly,assembly,obc2,True,True,True,False,False,False,True,True,True,True,True
+PZ16b_SimRNAAS1_1,PZ16b,PZ16,physics,SimRNA,qrnas,True,True,True,False,False,False,True,False,False,True,True
+PZ16b_SimRNAAS1_1,PZ16b,PZ16,physics,SimRNA,standard,False,False,False,False,False,False,False,False,False,False,False
+PZ16b_SimRNAAS1_1,PZ16b,PZ16,physics,SimRNA,vacuum,True,False,False,True,False,False,False,False,False,True,True
+PZ16b_SimRNAAS1_1,PZ16b,PZ16,physics,SimRNA,obc2,True,True,True,False,True,True,True,False,False,False,False
+PZ16b_SimRNAAS2_1,PZ16b,PZ16,physics,SimRNA,qrnas,True,True,True,False,False,False,False,False,False,True,True
+PZ16b_SimRNAAS2_1,PZ16b,PZ16,physics,SimRNA,standard,True,True,True,False,True,True,False,False,False,False,False
+PZ16b_SimRNAAS2_1,PZ16b,PZ16,physics,SimRNA,vacuum,True,False,False,True,False,False,False,False,False,True,False
+PZ16b_SimRNAAS2_1,PZ16b,PZ16,physics,SimRNA,obc2,True,True,True,False,True,True,False,False,False,False,False
+PZ18_3dRNA_1,PZ18,PZ18,fragment assembly,assembly,qrnas,False,False,False,False,False,False,False,False,False,True,True
+PZ18_3dRNA_1,PZ18,PZ18,fragment assembly,assembly,standard,False,False,False,False,False,False,False,False,False,False,False
+PZ18_3dRNA_1,PZ18,PZ18,fragment assembly,assembly,vacuum,False,False,False,False,False,False,False,False,False,True,True
+PZ18_3dRNA_1,PZ18,PZ18,fragment assembly,assembly,obc2,True,True,True,False,True,True,False,False,False,False,False
+PZ18_Das_1,PZ18,PZ18,human-guided,mixed workflow,qrnas,True,True,True,False,False,False,False,False,False,True,True
+PZ18_Das_1,PZ18,PZ18,human-guided,mixed workflow,standard,True,False,False,False,False,False,False,False,False,False,True
+PZ18_Das_1,PZ18,PZ18,human-guided,mixed workflow,vacuum,True,False,False,True,False,False,False,False,False,True,True
+PZ18_Das_1,PZ18,PZ18,human-guided,mixed workflow,obc2,True,True,True,False,False,False,False,True,True,True,True
+PZ18_Ding_1,PZ18,PZ18,physics,other simulation,qrnas,True,True,True,False,True,False,False,True,True,False,True
+PZ18_Ding_1,PZ18,PZ18,physics,other simulation,standard,False,False,False,False,False,False,False,False,False,False,False
+PZ18_Ding_1,PZ18,PZ18,physics,other simulation,vacuum,True,False,False,True,False,False,False,False,False,True,False
+PZ18_Ding_1,PZ18,PZ18,physics,other simulation,obc2,True,True,True,False,True,True,False,False,False,False,False
+PZ18_Dokholyan_1,PZ18,PZ18,human-guided,mixed workflow,qrnas,True,True,True,False,True,False,False,False,False,False,True
+PZ18_Dokholyan_1,PZ18,PZ18,human-guided,mixed workflow,standard,False,True,False,False,False,False,False,False,False,False,False
+PZ18_Dokholyan_1,PZ18,PZ18,human-guided,mixed workflow,vacuum,True,False,False,True,False,False,False,False,False,True,False
+PZ18_Dokholyan_1,PZ18,PZ18,human-guided,mixed workflow,obc2,True,True,True,False,True,True,False,False,False,False,False
+PZ18_LeeAS_1,PZ18,PZ18,unclassified,unverified,qrnas,True,True,True,False,False,False,False,False,False,True,True
+PZ18_LeeAS_1,PZ18,PZ18,unclassified,unverified,standard,False,False,False,False,False,False,False,False,False,True,False
+PZ18_LeeAS_1,PZ18,PZ18,unclassified,unverified,vacuum,True,False,False,True,False,False,False,False,False,True,True
+PZ18_LeeAS_1,PZ18,PZ18,unclassified,unverified,obc2,True,False,False,True,False,False,False,False,False,True,True
+PZ18_Lee_1,PZ18,PZ18,unclassified,unverified,qrnas,True,True,True,False,False,False,False,False,False,True,True
+PZ18_Lee_1,PZ18,PZ18,unclassified,unverified,standard,False,False,False,False,False,False,False,False,False,True,False
+PZ18_Lee_1,PZ18,PZ18,unclassified,unverified,vacuum,True,False,False,True,False,False,False,False,False,True,True
+PZ18_Lee_1,PZ18,PZ18,unclassified,unverified,obc2,True,False,False,True,False,False,False,False,False,True,True
+PZ18_RW3D_1,PZ18,PZ18,fragment assembly,assembly,qrnas,True,True,True,False,False,False,False,False,False,True,True
+PZ18_RW3D_1,PZ18,PZ18,fragment assembly,assembly,standard,False,True,False,False,False,False,False,False,False,False,True
+PZ18_RW3D_1,PZ18,PZ18,fragment assembly,assembly,vacuum,True,False,False,True,False,False,False,False,False,True,True
+PZ18_RW3D_1,PZ18,PZ18,fragment assembly,assembly,obc2,True,False,False,True,False,False,False,False,False,True,True
+PZ18_SimRNA_1,PZ18,PZ18,physics,SimRNA,qrnas,True,True,True,False,False,False,False,False,False,True,True
+PZ18_SimRNA_1,PZ18,PZ18,physics,SimRNA,standard,True,False,False,True,False,False,False,False,False,False,False
+PZ18_SimRNA_1,PZ18,PZ18,physics,SimRNA,vacuum,False,False,False,False,False,False,False,False,False,True,True
+PZ18_SimRNA_1,PZ18,PZ18,physics,SimRNA,obc2,False,False,False,False,False,False,False,False,False,True,True
+PZ18_Szachniuk_1,PZ18,PZ18,fragment assembly,assembly,qrnas,True,True,True,False,False,False,False,False,False,True,True
+PZ18_Szachniuk_1,PZ18,PZ18,fragment assembly,assembly,standard,False,False,False,False,False,False,False,False,False,True,False
+PZ18_Szachniuk_1,PZ18,PZ18,fragment assembly,assembly,vacuum,True,False,False,True,False,False,False,False,False,True,True
+PZ18_Szachniuk_1,PZ18,PZ18,fragment assembly,assembly,obc2,True,True,True,False,False,False,False,False,False,True,True
+PZ22_Bujnicki_1,PZ22,PZ22,human-guided,mixed workflow,qrnas,True,True,True,False,True,True,False,False,False,False,False
+PZ22_Bujnicki_1,PZ22,PZ22,human-guided,mixed workflow,standard,False,True,False,False,False,False,False,False,False,False,False
+PZ22_Bujnicki_1,PZ22,PZ22,human-guided,mixed workflow,vacuum,True,False,False,True,False,False,False,False,False,True,False
+PZ22_Bujnicki_1,PZ22,PZ22,human-guided,mixed workflow,obc2,True,True,True,False,True,True,False,False,False,False,False
+PZ22_Dokholyan_1,PZ22,PZ22,human-guided,mixed workflow,qrnas,False,False,False,False,False,False,False,False,False,False,True
+PZ22_Dokholyan_1,PZ22,PZ22,human-guided,mixed workflow,standard,False,True,False,False,False,False,False,False,False,False,False
+PZ22_Dokholyan_1,PZ22,PZ22,human-guided,mixed workflow,vacuum,True,False,False,True,False,False,False,False,False,True,True
+PZ22_Dokholyan_1,PZ22,PZ22,human-guided,mixed workflow,obc2,True,True,True,False,True,True,False,False,False,False,False
+PZ22_SimRNA_1,PZ22,PZ22,physics,SimRNA,qrnas,True,True,True,False,False,False,False,False,False,True,True
+PZ22_SimRNA_1,PZ22,PZ22,physics,SimRNA,standard,False,True,False,False,False,False,False,False,False,False,True
+PZ22_SimRNA_1,PZ22,PZ22,physics,SimRNA,vacuum,True,False,False,True,False,False,False,False,False,True,True
+PZ22_SimRNA_1,PZ22,PZ22,physics,SimRNA,obc2,True,True,True,False,True,True,False,False,False,False,False
+PZ22_Xiao_1,PZ22,PZ22,fragment assembly,assembly,qrnas,True,False,False,True,False,False,False,False,False,True,True
+PZ22_Xiao_1,PZ22,PZ22,fragment assembly,assembly,standard,True,True,True,False,False,False,False,False,False,True,False
+PZ22_Xiao_1,PZ22,PZ22,fragment assembly,assembly,vacuum,False,False,False,False,False,False,False,False,False,True,True
+PZ22_Xiao_1,PZ22,PZ22,fragment assembly,assembly,obc2,False,True,False,False,False,False,False,False,False,False,False
+PZ25_Adamiak_1,PZ25,PZ25,fragment assembly,assembly,qrnas,True,True,True,False,False,False,False,False,False,True,True
+PZ25_Adamiak_1,PZ25,PZ25,fragment assembly,assembly,standard,False,True,False,False,False,False,False,False,False,True,True
+PZ25_Adamiak_1,PZ25,PZ25,fragment assembly,assembly,vacuum,True,False,False,True,False,False,False,False,False,True,True
+PZ25_Adamiak_1,PZ25,PZ25,fragment assembly,assembly,obc2,True,True,True,False,False,False,True,False,False,True,True
+PZ25_Bujnicki_1,PZ25,PZ25,human-guided,mixed workflow,qrnas,True,False,False,True,False,False,False,False,False,True,False
+PZ25_Bujnicki_1,PZ25,PZ25,human-guided,mixed workflow,standard,False,False,False,False,False,False,False,False,False,True,False
+PZ25_Bujnicki_1,PZ25,PZ25,human-guided,mixed workflow,vacuum,True,False,False,True,False,False,False,False,False,True,False
+PZ25_Bujnicki_1,PZ25,PZ25,human-guided,mixed workflow,obc2,True,True,True,False,True,True,False,True,True,False,False
+PZ25_Chen_1,PZ25,PZ25,human-guided,mixed workflow,qrnas,False,False,False,False,False,False,False,False,False,True,True
+PZ25_Chen_1,PZ25,PZ25,human-guided,mixed workflow,standard,False,False,False,False,False,False,False,False,False,False,False
+PZ25_Chen_1,PZ25,PZ25,human-guided,mixed workflow,vacuum,False,False,False,False,False,False,False,False,False,True,True
+PZ25_Chen_1,PZ25,PZ25,human-guided,mixed workflow,obc2,False,False,False,False,False,False,False,False,False,True,True
+PZ25_Ding_1,PZ25,PZ25,physics,other simulation,qrnas,True,True,True,False,True,False,False,False,False,False,True
+PZ25_Ding_1,PZ25,PZ25,physics,other simulation,standard,False,False,False,False,False,False,False,False,False,False,False
+PZ25_Ding_1,PZ25,PZ25,physics,other simulation,vacuum,True,False,False,True,False,False,False,False,False,True,True
+PZ25_Ding_1,PZ25,PZ25,physics,other simulation,obc2,True,True,True,False,True,True,False,False,False,False,False
+PZ25_RNAComposer_1,PZ25,PZ25,fragment assembly,assembly,qrnas,True,False,False,True,False,False,False,False,False,True,True
+PZ25_RNAComposer_1,PZ25,PZ25,fragment assembly,assembly,standard,False,True,False,False,False,False,False,False,False,False,True
+PZ25_RNAComposer_1,PZ25,PZ25,fragment assembly,assembly,vacuum,True,False,False,True,False,False,False,False,False,True,True
+PZ25_RNAComposer_1,PZ25,PZ25,fragment assembly,assembly,obc2,True,False,False,True,False,False,False,False,False,True,True
+PZ25_SimRNA_1,PZ25,PZ25,physics,SimRNA,qrnas,True,True,True,False,False,False,False,False,False,True,True
+PZ25_SimRNA_1,PZ25,PZ25,physics,SimRNA,standard,False,True,False,False,False,False,False,False,False,False,True
+PZ25_SimRNA_1,PZ25,PZ25,physics,SimRNA,vacuum,True,False,False,True,False,False,False,False,False,True,True
+PZ25_SimRNA_1,PZ25,PZ25,physics,SimRNA,obc2,True,True,True,False,True,True,True,False,False,False,False
+PZ25_Xiao_1,PZ25,PZ25,fragment assembly,assembly,qrnas,False,True,False,False,False,False,False,False,False,True,True
+PZ25_Xiao_1,PZ25,PZ25,fragment assembly,assembly,standard,False,True,False,False,False,False,False,False,False,False,False
+PZ25_Xiao_1,PZ25,PZ25,fragment assembly,assembly,vacuum,True,False,False,True,False,False,False,False,False,True,True
+PZ25_Xiao_1,PZ25,PZ25,fragment assembly,assembly,obc2,True,True,True,False,True,True,False,False,False,False,False
+PZ25_iFoldRNA_1,PZ25,PZ25,physics,other simulation,qrnas,False,False,False,False,False,False,False,False,False,True,True
+PZ25_iFoldRNA_1,PZ25,PZ25,physics,other simulation,standard,False,True,False,False,False,False,False,False,False,True,False
+PZ25_iFoldRNA_1,PZ25,PZ25,physics,other simulation,vacuum,True,False,False,True,False,False,False,False,False,True,True
+PZ25_iFoldRNA_1,PZ25,PZ25,physics,other simulation,obc2,False,True,False,False,False,False,False,False,False,False,False
+PZ29_Chen_1,PZ29,PZ29,human-guided,mixed workflow,qrnas,False,True,False,False,False,False,False,True,False,False,False
+PZ29_Chen_1,PZ29,PZ29,human-guided,mixed workflow,standard,False,False,False,False,False,False,False,False,False,False,False
+PZ29_Chen_1,PZ29,PZ29,human-guided,mixed workflow,vacuum,False,False,False,False,False,False,False,False,False,False,False
+PZ29_Chen_1,PZ29,PZ29,human-guided,mixed workflow,obc2,False,True,False,False,False,False,False,True,False,False,False
+PZ29_Dokholyan_1,PZ29,PZ29,human-guided,mixed workflow,qrnas,False,False,False,False,False,False,False,False,False,True,True
+PZ29_Dokholyan_1,PZ29,PZ29,human-guided,mixed workflow,standard,False,True,False,False,False,False,False,False,False,True,False
+PZ29_Dokholyan_1,PZ29,PZ29,human-guided,mixed workflow,vacuum,True,False,False,True,False,False,False,False,False,True,True
+PZ29_Dokholyan_1,PZ29,PZ29,human-guided,mixed workflow,obc2,False,True,False,False,False,False,False,False,False,False,False
+PZ29_RNAComposer_1,PZ29,PZ29,fragment assembly,assembly,qrnas,True,False,False,True,False,False,False,False,False,True,True
+PZ29_RNAComposer_1,PZ29,PZ29,fragment assembly,assembly,standard,True,True,True,False,False,False,False,False,False,True,True
+PZ29_RNAComposer_1,PZ29,PZ29,fragment assembly,assembly,vacuum,True,False,False,True,False,False,False,False,False,True,True
+PZ29_RNAComposer_1,PZ29,PZ29,fragment assembly,assembly,obc2,True,True,True,False,False,False,False,False,False,True,True
+PZ29_SimRNA_1,PZ29,PZ29,physics,SimRNA,qrnas,True,True,True,False,False,False,True,False,False,True,True
+PZ29_SimRNA_1,PZ29,PZ29,physics,SimRNA,standard,True,True,True,False,True,False,False,False,False,False,True
+PZ29_SimRNA_1,PZ29,PZ29,physics,SimRNA,vacuum,False,False,False,False,False,False,False,False,False,True,True
+PZ29_SimRNA_1,PZ29,PZ29,physics,SimRNA,obc2,False,False,False,False,False,False,False,False,False,True,True
+PZ29_Szachniuk_1,PZ29,PZ29,fragment assembly,assembly,qrnas,True,False,False,True,False,False,False,False,False,True,True
+PZ29_Szachniuk_1,PZ29,PZ29,fragment assembly,assembly,standard,False,False,False,False,False,False,False,False,False,False,True
+PZ29_Szachniuk_1,PZ29,PZ29,fragment assembly,assembly,vacuum,True,False,False,True,False,False,False,False,False,True,True
+PZ29_Szachniuk_1,PZ29,PZ29,fragment assembly,assembly,obc2,True,True,True,False,False,False,False,False,False,True,True
+PZ32_Bujnicki_1,PZ32,PZ32,human-guided,mixed workflow,qrnas,True,True,True,False,True,True,False,False,False,False,False
+PZ32_Bujnicki_1,PZ32,PZ32,human-guided,mixed workflow,standard,False,False,False,False,False,False,False,False,False,False,False
+PZ32_Bujnicki_1,PZ32,PZ32,human-guided,mixed workflow,vacuum,True,False,False,True,False,False,False,False,False,True,False
+PZ32_Bujnicki_1,PZ32,PZ32,human-guided,mixed workflow,obc2,True,True,True,False,True,True,False,False,False,False,False
+PZ32_Chen_1,PZ32,PZ32,human-guided,mixed workflow,qrnas,False,True,False,False,False,False,False,False,False,True,True
+PZ32_Chen_1,PZ32,PZ32,human-guided,mixed workflow,standard,False,False,False,False,False,False,False,False,False,False,False
+PZ32_Chen_1,PZ32,PZ32,human-guided,mixed workflow,vacuum,False,False,False,False,False,False,False,False,False,True,True
+PZ32_Chen_1,PZ32,PZ32,human-guided,mixed workflow,obc2,False,False,False,False,False,False,False,False,False,True,True
+PZ32_Das_1,PZ32,PZ32,human-guided,mixed workflow,qrnas,True,False,False,True,False,False,False,False,False,True,True
+PZ32_Das_1,PZ32,PZ32,human-guided,mixed workflow,standard,False,False,False,False,False,False,False,False,False,False,True
+PZ32_Das_1,PZ32,PZ32,human-guided,mixed workflow,vacuum,True,False,False,True,False,False,False,False,False,True,True
+PZ32_Das_1,PZ32,PZ32,human-guided,mixed workflow,obc2,True,False,False,True,False,False,False,False,False,True,True
+PZ32_Dfold_1,PZ32,PZ32,deep learning,neural plus optimization,qrnas,True,True,True,False,False,False,False,False,False,True,True
+PZ32_Dfold_1,PZ32,PZ32,deep learning,neural plus optimization,standard,True,True,True,False,True,True,False,False,False,False,False
+PZ32_Dfold_1,PZ32,PZ32,deep learning,neural plus optimization,vacuum,False,False,False,False,False,False,False,False,False,False,False
+PZ32_Dfold_1,PZ32,PZ32,deep learning,neural plus optimization,obc2,False,False,False,False,False,False,False,False,False,False,False
+PZ32_Ding_1,PZ32,PZ32,physics,other simulation,qrnas,True,False,False,True,False,False,False,False,False,True,True
+PZ32_Ding_1,PZ32,PZ32,physics,other simulation,standard,False,False,False,False,False,False,False,False,False,False,False
+PZ32_Ding_1,PZ32,PZ32,physics,other simulation,vacuum,True,False,False,True,False,False,False,False,False,True,False
+PZ32_Ding_1,PZ32,PZ32,physics,other simulation,obc2,True,True,True,False,True,True,False,False,False,False,False
+PZ32_Perez_1,PZ32,PZ32,physics,other simulation,qrnas,True,True,True,False,True,True,False,False,False,False,False
+PZ32_Perez_1,PZ32,PZ32,physics,other simulation,standard,True,False,False,True,False,False,False,False,False,False,False
+PZ32_Perez_1,PZ32,PZ32,physics,other simulation,vacuum,True,False,False,True,False,False,False,False,False,False,False
+PZ32_Perez_1,PZ32,PZ32,physics,other simulation,obc2,True,True,True,False,True,True,False,False,False,False,False
+PZ32_RNAComposer_1,PZ32,PZ32,fragment assembly,assembly,qrnas,True,False,False,True,False,False,False,False,False,True,True
+PZ32_RNAComposer_1,PZ32,PZ32,fragment assembly,assembly,standard,False,False,False,False,False,False,False,False,False,False,True
+PZ32_RNAComposer_1,PZ32,PZ32,fragment assembly,assembly,vacuum,True,False,False,True,False,False,False,False,False,True,True
+PZ32_RNAComposer_1,PZ32,PZ32,fragment assembly,assembly,obc2,True,True,True,False,False,False,False,False,False,True,True
+PZ32_SimRNA_1,PZ32,PZ32,physics,SimRNA,qrnas,True,True,True,False,False,False,False,False,False,True,True
+PZ32_SimRNA_1,PZ32,PZ32,physics,SimRNA,standard,True,False,False,True,False,False,False,False,False,False,True
+PZ32_SimRNA_1,PZ32,PZ32,physics,SimRNA,vacuum,True,False,False,True,False,False,False,False,False,True,True
+PZ32_SimRNA_1,PZ32,PZ32,physics,SimRNA,obc2,True,True,True,False,False,False,False,False,False,True,False
+PZ32_Szachniuk_1,PZ32,PZ32,fragment assembly,assembly,qrnas,True,True,True,False,True,True,False,False,False,False,False
+PZ32_Szachniuk_1,PZ32,PZ32,fragment assembly,assembly,standard,True,True,True,False,True,True,False,False,False,False,False
+PZ32_Szachniuk_1,PZ32,PZ32,fragment assembly,assembly,vacuum,True,False,False,True,False,False,False,False,False,False,False
+PZ32_Szachniuk_1,PZ32,PZ32,fragment assembly,assembly,obc2,True,True,True,False,True,True,False,False,False,False,False
+PZ32_Xiao_1,PZ32,PZ32,fragment assembly,assembly,qrnas,False,False,False,False,False,False,False,False,False,True,True
+PZ32_Xiao_1,PZ32,PZ32,fragment assembly,assembly,standard,False,False,False,False,False,False,False,False,False,False,False
+PZ32_Xiao_1,PZ32,PZ32,fragment assembly,assembly,vacuum,False,False,False,False,False,False,False,False,False,True,True
+PZ32_Xiao_1,PZ32,PZ32,fragment assembly,assembly,obc2,False,True,False,False,False,False,False,False,False,False,False
+PZ33_Bujnicki_1,PZ33,PZ33,human-guided,mixed workflow,qrnas,False,False,False,False,False,False,False,False,False,True,True
+PZ33_Bujnicki_1,PZ33,PZ33,human-guided,mixed workflow,standard,False,False,False,False,False,False,False,False,False,True,False
+PZ33_Bujnicki_1,PZ33,PZ33,human-guided,mixed workflow,vacuum,True,False,False,True,False,False,False,False,False,True,False
+PZ33_Bujnicki_1,PZ33,PZ33,human-guided,mixed workflow,obc2,True,True,True,False,True,True,False,True,True,False,False
+PZ33_Das_1,PZ33,PZ33,human-guided,mixed workflow,qrnas,True,False,False,True,False,False,False,False,False,True,True
+PZ33_Das_1,PZ33,PZ33,human-guided,mixed workflow,standard,False,True,False,False,False,False,False,False,False,False,True
+PZ33_Das_1,PZ33,PZ33,human-guided,mixed workflow,vacuum,True,False,False,True,False,False,False,False,False,True,True
+PZ33_Das_1,PZ33,PZ33,human-guided,mixed workflow,obc2,True,False,False,True,False,False,False,False,False,True,True
+PZ33_Dfold2_1,PZ33,PZ33,deep learning,neural plus optimization,qrnas,True,True,True,False,False,False,False,True,True,True,True
+PZ33_Dfold2_1,PZ33,PZ33,deep learning,neural plus optimization,standard,False,False,False,False,False,False,False,False,False,False,False
+PZ33_Dfold2_1,PZ33,PZ33,deep learning,neural plus optimization,vacuum,True,False,False,True,False,False,False,False,False,True,True
+PZ33_Dfold2_1,PZ33,PZ33,deep learning,neural plus optimization,obc2,True,False,False,True,False,False,False,False,False,True,False
+PZ33_Ding_1,PZ33,PZ33,physics,other simulation,qrnas,True,False,False,True,False,False,False,False,False,True,True
+PZ33_Ding_1,PZ33,PZ33,physics,other simulation,standard,False,True,False,False,False,False,False,False,False,False,False
+PZ33_Ding_1,PZ33,PZ33,physics,other simulation,vacuum,True,False,False,True,False,False,False,False,False,True,False
+PZ33_Ding_1,PZ33,PZ33,physics,other simulation,obc2,True,True,True,False,True,True,False,False,False,False,False
+PZ33_Dokholyan_1,PZ33,PZ33,human-guided,mixed workflow,qrnas,True,True,True,False,False,False,True,False,False,True,True
+PZ33_Dokholyan_1,PZ33,PZ33,human-guided,mixed workflow,standard,False,True,False,False,False,False,False,False,False,False,False
+PZ33_Dokholyan_1,PZ33,PZ33,human-guided,mixed workflow,vacuum,True,False,False,True,False,False,False,False,False,True,False
+PZ33_Dokholyan_1,PZ33,PZ33,human-guided,mixed workflow,obc2,True,True,True,False,True,True,False,False,False,False,False
+PZ33_Nithin_1,PZ33,PZ33,human-guided,mixed workflow,qrnas,False,True,False,False,False,False,False,False,False,True,True
+PZ33_Nithin_1,PZ33,PZ33,human-guided,mixed workflow,standard,False,True,False,False,False,False,False,False,False,False,False
+PZ33_Nithin_1,PZ33,PZ33,human-guided,mixed workflow,vacuum,False,False,False,False,False,False,False,False,False,True,False
+PZ33_Nithin_1,PZ33,PZ33,human-guided,mixed workflow,obc2,False,True,False,False,False,False,False,True,False,True,False
+PZ33_Perez_1,PZ33,PZ33,physics,other simulation,qrnas,True,True,True,False,True,True,False,False,False,False,False
+PZ33_Perez_1,PZ33,PZ33,physics,other simulation,standard,True,True,True,False,True,True,False,False,False,False,False
+PZ33_Perez_1,PZ33,PZ33,physics,other simulation,vacuum,True,False,False,True,False,False,False,False,False,False,False
+PZ33_Perez_1,PZ33,PZ33,physics,other simulation,obc2,True,True,True,False,True,True,False,True,True,False,False
+PZ33_RNAComposer_1,PZ33,PZ33,fragment assembly,assembly,qrnas,True,False,False,True,False,False,False,False,False,True,True
+PZ33_RNAComposer_1,PZ33,PZ33,fragment assembly,assembly,standard,True,False,False,True,False,False,False,False,False,False,False
+PZ33_RNAComposer_1,PZ33,PZ33,fragment assembly,assembly,vacuum,True,False,False,True,False,False,False,False,False,True,True
+PZ33_RNAComposer_1,PZ33,PZ33,fragment assembly,assembly,obc2,True,True,True,False,False,False,False,False,False,True,True
+PZ33_Xiao_1,PZ33,PZ33,fragment assembly,assembly,qrnas,False,False,False,False,False,False,False,False,False,True,True
+PZ33_Xiao_1,PZ33,PZ33,fragment assembly,assembly,standard,False,False,False,False,False,False,False,False,False,False,False
+PZ33_Xiao_1,PZ33,PZ33,fragment assembly,assembly,vacuum,False,False,False,False,False,False,False,False,False,True,True
+PZ33_Xiao_1,PZ33,PZ33,fragment assembly,assembly,obc2,False,True,False,False,False,False,False,True,False,False,False
+PZ35_Dfold2_1,PZ35,PZ35,deep learning,neural plus optimization,qrnas,False,True,False,False,False,False,False,False,False,False,False
+PZ35_Dfold2_1,PZ35,PZ35,deep learning,neural plus optimization,standard,False,False,False,False,False,False,False,False,False,True,False
+PZ35_Dfold2_1,PZ35,PZ35,deep learning,neural plus optimization,vacuum,True,False,False,True,False,False,False,False,False,True,False
+PZ35_Dfold2_1,PZ35,PZ35,deep learning,neural plus optimization,obc2,True,True,True,False,True,True,False,False,False,False,False
+PZ35_SimRNA_1,PZ35,PZ35,physics,SimRNA,qrnas,True,True,True,False,False,False,True,False,False,True,True
+PZ35_SimRNA_1,PZ35,PZ35,physics,SimRNA,standard,False,False,False,False,False,False,False,False,False,False,True
+PZ35_SimRNA_1,PZ35,PZ35,physics,SimRNA,vacuum,True,False,False,True,False,False,False,False,False,True,False
+PZ35_SimRNA_1,PZ35,PZ35,physics,SimRNA,obc2,True,True,True,False,True,True,True,False,False,False,False
+PZ37_Bujnicki_1,PZ37,PZ37,human-guided,mixed workflow,qrnas,True,True,True,False,False,False,False,False,False,True,True
+PZ37_Bujnicki_1,PZ37,PZ37,human-guided,mixed workflow,standard,False,True,False,False,False,False,False,False,False,False,True
+PZ37_Bujnicki_1,PZ37,PZ37,human-guided,mixed workflow,vacuum,True,False,False,True,False,False,False,False,False,True,True
+PZ37_Bujnicki_1,PZ37,PZ37,human-guided,mixed workflow,obc2,True,True,True,False,False,False,False,False,False,True,False
+PZ37_Chen_1,PZ37,PZ37,human-guided,mixed workflow,qrnas,False,False,False,False,False,False,False,False,False,True,True
+PZ37_Chen_1,PZ37,PZ37,human-guided,mixed workflow,standard,False,False,False,False,False,False,False,False,False,False,False
+PZ37_Chen_1,PZ37,PZ37,human-guided,mixed workflow,vacuum,True,False,False,True,False,False,False,False,False,True,False
+PZ37_Chen_1,PZ37,PZ37,human-guided,mixed workflow,obc2,True,False,False,True,False,False,False,False,False,True,False
+PZ37_DasSWMapo_1,PZ37,PZ37,physics,other simulation,qrnas,True,False,False,True,False,False,False,False,False,True,True
+PZ37_DasSWMapo_1,PZ37,PZ37,physics,other simulation,standard,False,False,False,False,False,False,False,False,False,False,True
+PZ37_DasSWMapo_1,PZ37,PZ37,physics,other simulation,vacuum,True,False,False,True,False,False,False,False,False,True,True
+PZ37_DasSWMapo_1,PZ37,PZ37,physics,other simulation,obc2,True,False,False,True,False,False,False,False,False,True,True
+PZ37_Dfold_1,PZ37,PZ37,deep learning,neural plus optimization,qrnas,True,True,True,False,False,False,False,False,False,True,True
+PZ37_Dfold_1,PZ37,PZ37,deep learning,neural plus optimization,standard,True,False,False,True,False,False,False,False,False,True,True
+PZ37_Dfold_1,PZ37,PZ37,deep learning,neural plus optimization,vacuum,True,False,False,True,False,False,False,False,False,True,False
+PZ37_Dfold_1,PZ37,PZ37,deep learning,neural plus optimization,obc2,True,True,True,False,False,False,False,False,False,True,False
+PZ37_Ding_1,PZ37,PZ37,physics,other simulation,qrnas,True,True,True,False,False,False,False,False,False,True,True
+PZ37_Ding_1,PZ37,PZ37,physics,other simulation,standard,False,True,False,False,False,False,False,False,False,False,False
+PZ37_Ding_1,PZ37,PZ37,physics,other simulation,vacuum,True,False,False,True,False,False,False,False,False,True,True
+PZ37_Ding_1,PZ37,PZ37,physics,other simulation,obc2,True,False,False,True,False,False,False,False,False,False,False
+PZ37_Dokholyan_1,PZ37,PZ37,human-guided,mixed workflow,qrnas,False,True,False,False,False,False,False,True,False,False,False
+PZ37_Dokholyan_1,PZ37,PZ37,human-guided,mixed workflow,standard,False,False,False,False,False,False,False,False,False,False,False
+PZ37_Dokholyan_1,PZ37,PZ37,human-guided,mixed workflow,vacuum,False,False,False,False,False,False,False,False,False,False,False
+PZ37_Dokholyan_1,PZ37,PZ37,human-guided,mixed workflow,obc2,False,True,False,False,False,False,False,False,False,False,False
+PZ37_RNAComposer_1,PZ37,PZ37,fragment assembly,assembly,qrnas,True,False,False,True,False,False,False,False,False,True,True
+PZ37_RNAComposer_1,PZ37,PZ37,fragment assembly,assembly,standard,True,False,False,True,False,False,False,False,False,False,True
+PZ37_RNAComposer_1,PZ37,PZ37,fragment assembly,assembly,vacuum,True,False,False,True,False,False,False,False,False,True,True
+PZ37_RNAComposer_1,PZ37,PZ37,fragment assembly,assembly,obc2,True,True,True,False,False,False,False,False,False,True,True
+PZ37_Szachniuk_1,PZ37,PZ37,fragment assembly,assembly,qrnas,True,False,False,True,False,False,False,False,False,True,True
+PZ37_Szachniuk_1,PZ37,PZ37,fragment assembly,assembly,standard,True,False,False,True,False,False,False,False,False,False,False
+PZ37_Szachniuk_1,PZ37,PZ37,fragment assembly,assembly,vacuum,True,False,False,True,False,False,False,False,False,True,True
+PZ37_Szachniuk_1,PZ37,PZ37,fragment assembly,assembly,obc2,True,True,True,False,False,False,False,False,False,True,True
+PZ37_Xiao_1,PZ37,PZ37,fragment assembly,assembly,qrnas,False,False,False,False,False,False,False,False,False,True,True
+PZ37_Xiao_1,PZ37,PZ37,fragment assembly,assembly,standard,True,False,False,True,False,False,False,False,False,False,False
+PZ37_Xiao_1,PZ37,PZ37,fragment assembly,assembly,vacuum,True,False,False,True,False,False,False,False,False,True,True
+PZ37_Xiao_1,PZ37,PZ37,fragment assembly,assembly,obc2,True,False,False,True,False,False,False,False,False,False,False
+PZ37_Yang_1,PZ37,PZ37,deep learning,neural plus optimization,qrnas,True,False,False,True,False,False,False,False,False,True,True
+PZ37_Yang_1,PZ37,PZ37,deep learning,neural plus optimization,standard,False,True,False,False,False,False,False,False,False,True,True
+PZ37_Yang_1,PZ37,PZ37,deep learning,neural plus optimization,vacuum,True,False,False,True,False,False,False,False,False,True,True
+PZ37_Yang_1,PZ37,PZ37,deep learning,neural plus optimization,obc2,True,False,False,True,False,False,False,False,False,True,True
+R1205TS028_1,R1205,R1205,deep learning,direct neural,qrnas,True,False,False,True,False,False,False,False,False,True,True
+R1205TS028_1,R1205,R1205,deep learning,direct neural,standard,False,False,False,False,False,False,False,False,False,False,True
+R1205TS028_1,R1205,R1205,deep learning,direct neural,vacuum,True,False,False,True,False,False,False,False,False,True,True
+R1205TS028_1,R1205,R1205,deep learning,direct neural,obc2,True,True,True,False,True,False,False,False,False,False,True
+R1205TS052_1,R1205,R1205,deep learning,neural plus optimization,qrnas,True,False,False,True,False,False,False,False,False,True,True
+R1205TS052_1,R1205,R1205,deep learning,neural plus optimization,standard,False,False,False,False,False,False,False,False,False,True,True
+R1205TS052_1,R1205,R1205,deep learning,neural plus optimization,vacuum,True,False,False,True,False,False,False,False,False,True,True
+R1205TS052_1,R1205,R1205,deep learning,neural plus optimization,obc2,True,True,True,False,False,False,False,True,True,True,True
+R1205TS110_1,R1205,R1205,deep learning,direct neural,qrnas,True,False,False,True,False,False,False,False,False,True,True
+R1205TS110_1,R1205,R1205,deep learning,direct neural,standard,False,False,False,False,False,False,False,False,False,True,True
+R1205TS110_1,R1205,R1205,deep learning,direct neural,vacuum,True,False,False,True,False,False,False,False,False,True,True
+R1205TS110_1,R1205,R1205,deep learning,direct neural,obc2,True,True,True,False,False,False,False,False,False,True,True
+R1205TS208_1,R1205,R1205,unclassified,unverified,qrnas,True,True,True,False,True,True,False,False,False,False,False
+R1205TS208_1,R1205,R1205,unclassified,unverified,standard,True,False,False,True,False,False,False,False,False,False,True
+R1205TS208_1,R1205,R1205,unclassified,unverified,vacuum,True,False,False,True,False,False,False,False,False,False,False
+R1205TS208_1,R1205,R1205,unclassified,unverified,obc2,True,True,True,False,True,True,False,False,False,False,False
+R1205TS267_1,R1205,R1205,deep learning,mixed neural pool,qrnas,True,False,False,True,False,False,False,False,False,True,True
+R1205TS267_1,R1205,R1205,deep learning,mixed neural pool,standard,False,False,False,False,False,False,False,False,False,True,True
+R1205TS267_1,R1205,R1205,deep learning,mixed neural pool,vacuum,True,False,False,True,False,False,False,False,False,True,True
+R1205TS267_1,R1205,R1205,deep learning,mixed neural pool,obc2,True,True,True,False,False,False,False,False,False,True,True
+R1205TS304_1,R1205,R1205,deep learning,direct neural,qrnas,True,False,False,True,False,False,False,False,False,True,True
+R1205TS304_1,R1205,R1205,deep learning,direct neural,standard,False,True,False,False,False,False,False,False,False,False,False
+R1205TS304_1,R1205,R1205,deep learning,direct neural,vacuum,True,False,False,True,False,False,False,False,False,True,True
+R1205TS304_1,R1205,R1205,deep learning,direct neural,obc2,True,False,False,True,False,False,False,False,False,True,True
+R1205TS306_1,R1205,R1205,physics,SimRNA,qrnas,True,True,True,False,False,False,False,False,False,True,True
+R1205TS306_1,R1205,R1205,physics,SimRNA,standard,False,False,False,False,False,False,False,False,False,False,False
+R1205TS306_1,R1205,R1205,physics,SimRNA,vacuum,True,False,False,True,False,False,False,False,False,True,False
+R1205TS306_1,R1205,R1205,physics,SimRNA,obc2,True,True,True,False,True,True,False,False,False,False,False
+R1205TS423_1,R1205,R1205,unclassified,unverified,qrnas,True,True,True,False,False,False,False,True,True,True,True
+R1205TS423_1,R1205,R1205,unclassified,unverified,standard,False,False,False,False,False,False,False,False,False,False,True
+R1205TS423_1,R1205,R1205,unclassified,unverified,vacuum,True,False,False,True,False,False,False,False,False,True,False
+R1205TS423_1,R1205,R1205,unclassified,unverified,obc2,True,True,True,False,True,True,False,False,False,False,False
+R1205TS450_1,R1205,R1205,deep learning,direct neural,qrnas,True,False,False,True,False,False,False,False,False,True,True
+R1205TS450_1,R1205,R1205,deep learning,direct neural,standard,False,False,False,False,False,False,False,False,False,True,True
+R1205TS450_1,R1205,R1205,deep learning,direct neural,vacuum,True,False,False,True,False,False,False,False,False,True,True
+R1205TS450_1,R1205,R1205,deep learning,direct neural,obc2,True,True,True,False,True,True,False,False,False,False,False
+R1209TS028_1,R1209,RRE,deep learning,direct neural,qrnas,True,True,True,False,False,False,False,False,False,True,True
+R1209TS028_1,R1209,RRE,deep learning,direct neural,standard,False,False,False,False,False,False,False,False,False,False,True
+R1209TS028_1,R1209,RRE,deep learning,direct neural,vacuum,True,False,False,True,False,False,False,False,False,True,True
+R1209TS028_1,R1209,RRE,deep learning,direct neural,obc2,True,True,True,False,False,False,True,True,True,True,True
+R1209TS052_1,R1209,RRE,deep learning,neural plus optimization,qrnas,True,False,False,True,False,False,False,False,False,True,True
+R1209TS052_1,R1209,RRE,deep learning,neural plus optimization,standard,False,True,False,False,False,False,False,False,False,False,False
+R1209TS052_1,R1209,RRE,deep learning,neural plus optimization,vacuum,True,False,False,True,False,False,False,False,False,True,True
+R1209TS052_1,R1209,RRE,deep learning,neural plus optimization,obc2,True,False,False,True,False,False,False,False,False,True,True
+R1209TS110_1,R1209,RRE,deep learning,direct neural,qrnas,True,True,True,False,False,False,False,False,False,True,True
+R1209TS110_1,R1209,RRE,deep learning,direct neural,standard,True,False,False,True,False,False,False,False,False,False,False
+R1209TS110_1,R1209,RRE,deep learning,direct neural,vacuum,True,False,False,True,False,False,False,False,False,True,True
+R1209TS110_1,R1209,RRE,deep learning,direct neural,obc2,True,True,True,False,False,False,True,False,False,True,False
+R1209TS208_1,R1209,RRE,unclassified,unverified,qrnas,True,False,False,True,False,False,False,False,False,True,True
+R1209TS208_1,R1209,RRE,unclassified,unverified,standard,False,True,False,False,False,False,False,False,False,False,True
+R1209TS208_1,R1209,RRE,unclassified,unverified,vacuum,True,False,False,True,False,False,False,False,False,True,True
+R1209TS208_1,R1209,RRE,unclassified,unverified,obc2,True,False,False,True,False,False,False,False,False,True,True
+R1209TS267_1,R1209,RRE,deep learning,mixed neural pool,qrnas,True,True,True,False,False,False,False,False,False,True,True
+R1209TS267_1,R1209,RRE,deep learning,mixed neural pool,standard,False,False,False,False,False,False,False,False,False,False,True
+R1209TS267_1,R1209,RRE,deep learning,mixed neural pool,vacuum,True,False,False,True,False,False,False,False,False,True,True
+R1209TS267_1,R1209,RRE,deep learning,mixed neural pool,obc2,True,True,True,False,False,False,True,False,False,True,True
+R1209TS304_1,R1209,RRE,deep learning,direct neural,qrnas,True,False,False,True,False,False,False,False,False,True,True
+R1209TS304_1,R1209,RRE,deep learning,direct neural,standard,True,True,True,False,True,False,False,False,False,False,True
+R1209TS304_1,R1209,RRE,deep learning,direct neural,vacuum,False,False,False,False,False,False,False,False,False,False,False
+R1209TS304_1,R1209,RRE,deep learning,direct neural,obc2,False,False,False,False,False,False,False,False,False,False,False
+R1209TS306_1,R1209,RRE,physics,SimRNA,qrnas,True,True,True,False,False,False,True,False,False,True,True
+R1209TS306_1,R1209,RRE,physics,SimRNA,standard,True,False,False,True,False,False,False,False,False,False,False
+R1209TS306_1,R1209,RRE,physics,SimRNA,vacuum,True,False,False,True,False,False,False,False,False,True,True
+R1209TS306_1,R1209,RRE,physics,SimRNA,obc2,True,True,True,False,True,True,True,False,False,False,False
+R1209TS423_1,R1209,RRE,unclassified,unverified,qrnas,True,True,True,False,True,True,False,False,False,False,False
+R1209TS423_1,R1209,RRE,unclassified,unverified,standard,False,True,False,False,False,False,False,False,False,False,False
+R1209TS423_1,R1209,RRE,unclassified,unverified,vacuum,True,False,False,True,False,False,False,False,False,False,False
+R1209TS423_1,R1209,RRE,unclassified,unverified,obc2,True,False,False,True,False,False,False,False,False,False,False
+R1211TS028_1,R1211,R1211,deep learning,direct neural,qrnas,True,True,True,False,False,False,False,False,False,True,True
+R1211TS028_1,R1211,R1211,deep learning,direct neural,standard,False,False,False,False,False,False,False,False,False,True,True
+R1211TS028_1,R1211,R1211,deep learning,direct neural,vacuum,True,False,False,True,False,False,False,False,False,True,True
+R1211TS028_1,R1211,R1211,deep learning,direct neural,obc2,True,True,True,False,False,False,False,True,True,True,True
+R1211TS052_1,R1211,R1211,deep learning,neural plus optimization,qrnas,True,True,True,False,False,False,False,False,False,True,True
+R1211TS052_1,R1211,R1211,deep learning,neural plus optimization,standard,False,False,False,False,False,False,False,False,False,True,True
+R1211TS052_1,R1211,R1211,deep learning,neural plus optimization,vacuum,True,False,False,True,False,False,False,False,False,True,True
+R1211TS052_1,R1211,R1211,deep learning,neural plus optimization,obc2,True,True,True,False,False,False,True,False,False,True,True
+R1211TS094_1,R1211,R1211,physics,SimRNA,qrnas,True,True,True,False,False,False,False,False,False,True,True
+R1211TS094_1,R1211,R1211,physics,SimRNA,standard,False,False,False,False,False,False,False,False,False,True,True
+R1211TS094_1,R1211,R1211,physics,SimRNA,vacuum,True,False,False,True,False,False,False,False,False,True,True
+R1211TS094_1,R1211,R1211,physics,SimRNA,obc2,True,True,True,False,True,True,False,False,False,False,False
+R1211TS110_1,R1211,R1211,deep learning,direct neural,qrnas,True,True,True,False,False,False,False,False,False,True,True
+R1211TS110_1,R1211,R1211,deep learning,direct neural,standard,False,False,False,False,False,False,False,False,False,False,True
+R1211TS110_1,R1211,R1211,deep learning,direct neural,vacuum,True,False,False,True,False,False,False,False,False,True,True
+R1211TS110_1,R1211,R1211,deep learning,direct neural,obc2,True,True,True,False,False,False,True,True,True,True,True
+R1211TS267_1,R1211,R1211,deep learning,mixed neural pool,qrnas,True,True,True,False,False,False,False,False,False,True,True
+R1211TS267_1,R1211,R1211,deep learning,mixed neural pool,standard,True,True,True,False,False,False,False,False,False,True,True
+R1211TS267_1,R1211,R1211,deep learning,mixed neural pool,vacuum,True,False,False,True,False,False,False,False,False,True,True
+R1211TS267_1,R1211,R1211,deep learning,mixed neural pool,obc2,True,True,True,False,False,False,True,False,False,True,True
+R1211TS304_1,R1211,R1211,deep learning,direct neural,qrnas,True,False,False,True,False,False,False,False,False,True,True
+R1211TS304_1,R1211,R1211,deep learning,direct neural,standard,False,False,False,False,False,False,False,False,False,False,False
+R1211TS304_1,R1211,R1211,deep learning,direct neural,vacuum,True,False,False,True,False,False,False,False,False,True,True
+R1211TS304_1,R1211,R1211,deep learning,direct neural,obc2,True,False,False,True,False,False,False,False,False,True,True
+R1211TS306_1,R1211,R1211,physics,SimRNA,qrnas,True,True,True,False,False,False,False,False,False,True,True
+R1211TS306_1,R1211,R1211,physics,SimRNA,standard,False,True,False,False,False,False,False,False,False,False,True
+R1211TS306_1,R1211,R1211,physics,SimRNA,vacuum,True,False,False,True,False,False,False,False,False,True,True
+R1211TS306_1,R1211,R1211,physics,SimRNA,obc2,True,False,False,True,False,False,False,False,False,True,False
+R1211TS450_1,R1211,R1211,deep learning,direct neural,qrnas,False,True,False,False,False,False,False,False,False,True,True
+R1211TS450_1,R1211,R1211,deep learning,direct neural,standard,False,False,False,False,False,False,False,False,False,False,False
+R1211TS450_1,R1211,R1211,deep learning,direct neural,vacuum,True,False,False,True,False,False,False,False,False,True,True
+R1211TS450_1,R1211,R1211,deep learning,direct neural,obc2,False,True,False,False,False,False,False,True,False,False,False
+R1263TS028_1,R1263,ZTP,deep learning,direct neural,qrnas,True,False,False,True,False,False,False,False,False,True,True
+R1263TS028_1,R1263,ZTP,deep learning,direct neural,standard,False,False,False,False,False,False,False,False,False,False,True
+R1263TS028_1,R1263,ZTP,deep learning,direct neural,vacuum,True,False,False,True,False,False,False,False,False,True,True
+R1263TS028_1,R1263,ZTP,deep learning,direct neural,obc2,True,False,False,True,False,False,False,False,False,True,True
+R1263TS052_1,R1263,ZTP,deep learning,neural plus optimization,qrnas,False,True,False,False,False,False,False,False,False,True,True
+R1263TS052_1,R1263,ZTP,deep learning,neural plus optimization,standard,False,False,False,False,False,False,False,False,False,False,True
+R1263TS052_1,R1263,ZTP,deep learning,neural plus optimization,vacuum,True,False,False,True,False,False,False,False,False,True,True
+R1263TS052_1,R1263,ZTP,deep learning,neural plus optimization,obc2,True,True,True,False,False,False,True,True,True,True,True
+R1263TS094_1,R1263,ZTP,physics,SimRNA,qrnas,True,True,True,False,False,False,False,False,False,True,True
+R1263TS094_1,R1263,ZTP,physics,SimRNA,standard,False,False,False,False,False,False,False,False,False,False,False
+R1263TS094_1,R1263,ZTP,physics,SimRNA,vacuum,False,False,False,False,False,False,False,False,False,False,False
+R1263TS094_1,R1263,ZTP,physics,SimRNA,obc2,False,False,False,False,False,False,False,False,False,False,False
+R1263TS110_1,R1263,ZTP,deep learning,direct neural,qrnas,True,False,False,True,False,False,False,False,False,True,True
+R1263TS110_1,R1263,ZTP,deep learning,direct neural,standard,False,False,False,False,False,False,False,False,False,False,True
+R1263TS110_1,R1263,ZTP,deep learning,direct neural,vacuum,True,False,False,True,False,False,False,False,False,True,True
+R1263TS110_1,R1263,ZTP,deep learning,direct neural,obc2,True,False,False,True,False,False,False,False,False,True,True
+R1263TS267_1,R1263,ZTP,deep learning,mixed neural pool,qrnas,True,True,True,False,False,False,False,False,False,True,True
+R1263TS267_1,R1263,ZTP,deep learning,mixed neural pool,standard,False,False,False,False,False,False,False,False,False,False,True
+R1263TS267_1,R1263,ZTP,deep learning,mixed neural pool,vacuum,True,False,False,True,False,False,False,False,False,True,True
+R1263TS267_1,R1263,ZTP,deep learning,mixed neural pool,obc2,True,True,True,False,False,False,True,True,True,True,True
+R1263TS304_1,R1263,ZTP,deep learning,direct neural,qrnas,True,False,False,True,False,False,False,False,False,True,True
+R1263TS304_1,R1263,ZTP,deep learning,direct neural,standard,False,True,False,False,False,False,False,False,False,False,True
+R1263TS304_1,R1263,ZTP,deep learning,direct neural,vacuum,True,False,False,True,False,False,False,False,False,True,True
+R1263TS304_1,R1263,ZTP,deep learning,direct neural,obc2,True,False,False,True,False,False,False,False,False,True,True
+R1263TS306_1,R1263,ZTP,physics,SimRNA,qrnas,True,True,True,False,False,False,True,False,False,True,True
+R1263TS306_1,R1263,ZTP,physics,SimRNA,standard,False,True,False,False,False,False,False,False,False,False,True
+R1263TS306_1,R1263,ZTP,physics,SimRNA,vacuum,True,False,False,True,False,False,False,False,False,True,True
+R1263TS306_1,R1263,ZTP,physics,SimRNA,obc2,True,True,True,False,True,True,True,False,False,False,False
+R1263TS450_1,R1263,ZTP,deep learning,direct neural,qrnas,False,True,False,False,False,False,False,False,False,True,True
+R1263TS450_1,R1263,ZTP,deep learning,direct neural,standard,False,False,False,False,False,False,False,False,False,False,True
+R1263TS450_1,R1263,ZTP,deep learning,direct neural,vacuum,False,False,False,False,False,False,False,False,False,True,True
+R1263TS450_1,R1263,ZTP,deep learning,direct neural,obc2,True,True,True,False,True,True,True,True,True,False,False
+R1264TS028_1,R1264,ZTP,deep learning,direct neural,qrnas,True,False,False,True,False,False,False,False,False,True,True
+R1264TS028_1,R1264,ZTP,deep learning,direct neural,standard,False,True,False,False,False,False,False,False,False,False,False
+R1264TS028_1,R1264,ZTP,deep learning,direct neural,vacuum,True,False,False,True,False,False,False,False,False,True,True
+R1264TS028_1,R1264,ZTP,deep learning,direct neural,obc2,True,False,False,True,False,False,False,False,False,True,True
+R1264TS052_1,R1264,ZTP,deep learning,neural plus optimization,qrnas,False,True,False,False,False,False,False,False,False,True,True
+R1264TS052_1,R1264,ZTP,deep learning,neural plus optimization,standard,False,False,False,False,False,False,False,False,False,False,True
+R1264TS052_1,R1264,ZTP,deep learning,neural plus optimization,vacuum,True,False,False,True,False,False,False,False,False,True,True
+R1264TS052_1,R1264,ZTP,deep learning,neural plus optimization,obc2,True,True,True,False,False,False,True,True,True,True,True
+R1264TS094_1,R1264,ZTP,physics,SimRNA,qrnas,True,True,True,False,False,False,False,False,False,True,True
+R1264TS094_1,R1264,ZTP,physics,SimRNA,standard,False,False,False,False,False,False,False,False,False,False,False
+R1264TS094_1,R1264,ZTP,physics,SimRNA,vacuum,False,False,False,False,False,False,False,False,False,False,False
+R1264TS094_1,R1264,ZTP,physics,SimRNA,obc2,False,False,False,False,False,False,False,False,False,False,False
+R1264TS110_1,R1264,ZTP,deep learning,direct neural,qrnas,True,False,False,True,False,False,False,False,False,True,True
+R1264TS110_1,R1264,ZTP,deep learning,direct neural,standard,False,False,False,False,False,False,False,False,False,False,False
+R1264TS110_1,R1264,ZTP,deep learning,direct neural,vacuum,True,False,False,True,False,False,False,False,False,True,True
+R1264TS110_1,R1264,ZTP,deep learning,direct neural,obc2,True,True,True,False,False,False,False,False,False,True,True
+R1264TS208_1,R1264,ZTP,unclassified,unverified,qrnas,True,True,True,False,False,False,False,False,False,True,True
+R1264TS208_1,R1264,ZTP,unclassified,unverified,standard,True,True,True,False,True,False,False,False,False,False,True
+R1264TS208_1,R1264,ZTP,unclassified,unverified,vacuum,True,False,False,True,False,False,False,False,False,True,True
+R1264TS208_1,R1264,ZTP,unclassified,unverified,obc2,True,True,True,False,False,False,False,False,False,True,True
+R1264TS267_1,R1264,ZTP,deep learning,mixed neural pool,qrnas,True,True,True,False,False,False,False,False,False,True,True
+R1264TS267_1,R1264,ZTP,deep learning,mixed neural pool,standard,False,True,False,False,False,False,False,False,False,False,True
+R1264TS267_1,R1264,ZTP,deep learning,mixed neural pool,vacuum,True,False,False,True,False,False,False,False,False,True,True
+R1264TS267_1,R1264,ZTP,deep learning,mixed neural pool,obc2,True,True,True,False,False,False,True,True,True,True,True
+R1264TS304_1,R1264,ZTP,deep learning,direct neural,qrnas,True,False,False,True,False,False,False,False,False,True,True
+R1264TS304_1,R1264,ZTP,deep learning,direct neural,standard,False,False,False,False,False,False,False,False,False,False,False
+R1264TS304_1,R1264,ZTP,deep learning,direct neural,vacuum,True,False,False,True,False,False,False,False,False,True,True
+R1264TS304_1,R1264,ZTP,deep learning,direct neural,obc2,True,False,False,True,False,False,False,False,False,True,True
+R1264TS306_1,R1264,ZTP,physics,SimRNA,qrnas,True,True,True,False,False,False,True,False,False,True,True
+R1264TS306_1,R1264,ZTP,physics,SimRNA,standard,False,True,False,False,False,False,False,False,False,False,True
+R1264TS306_1,R1264,ZTP,physics,SimRNA,vacuum,True,False,False,True,False,False,False,False,False,True,True
+R1264TS306_1,R1264,ZTP,physics,SimRNA,obc2,True,True,True,False,True,True,True,False,False,False,False
+R1264TS450_1,R1264,ZTP,deep learning,direct neural,qrnas,False,True,False,False,False,False,False,False,False,True,True
+R1264TS450_1,R1264,ZTP,deep learning,direct neural,standard,False,True,False,False,False,False,False,False,False,True,True
+R1264TS450_1,R1264,ZTP,deep learning,direct neural,vacuum,False,False,False,False,False,False,False,False,False,True,True
+R1264TS450_1,R1264,ZTP,deep learning,direct neural,obc2,False,True,False,False,False,False,False,True,False,False,False
+R1271TS028_1,R1271,R1271,deep learning,direct neural,qrnas,True,False,False,True,False,False,False,False,False,True,True
+R1271TS028_1,R1271,R1271,deep learning,direct neural,standard,True,False,False,True,False,False,False,False,False,False,True
+R1271TS028_1,R1271,R1271,deep learning,direct neural,vacuum,True,False,False,True,False,False,False,False,False,True,True
+R1271TS028_1,R1271,R1271,deep learning,direct neural,obc2,True,True,True,False,False,False,False,False,False,True,False
+R1271TS052_1,R1271,R1271,deep learning,neural plus optimization,qrnas,True,False,False,True,False,False,False,False,False,True,True
+R1271TS052_1,R1271,R1271,deep learning,neural plus optimization,standard,False,False,False,False,False,False,False,False,False,True,True
+R1271TS052_1,R1271,R1271,deep learning,neural plus optimization,vacuum,False,False,False,False,False,False,False,False,False,True,True
+R1271TS052_1,R1271,R1271,deep learning,neural plus optimization,obc2,True,True,True,False,False,False,True,True,True,True,False
+R1271TS110_1,R1271,R1271,deep learning,direct neural,qrnas,True,False,False,True,False,False,False,False,False,True,True
+R1271TS110_1,R1271,R1271,deep learning,direct neural,standard,False,False,False,False,False,False,False,False,False,False,True
+R1271TS110_1,R1271,R1271,deep learning,direct neural,vacuum,True,False,False,True,False,False,False,False,False,True,True
+R1271TS110_1,R1271,R1271,deep learning,direct neural,obc2,True,True,True,False,False,False,False,False,False,True,False
+R1271TS147_1,R1271,R1271,unclassified,unverified,qrnas,True,False,False,True,False,False,False,False,False,True,True
+R1271TS147_1,R1271,R1271,unclassified,unverified,standard,False,True,False,False,False,False,False,False,False,False,False
+R1271TS147_1,R1271,R1271,unclassified,unverified,vacuum,True,False,False,True,False,False,False,False,False,True,True
+R1271TS147_1,R1271,R1271,unclassified,unverified,obc2,True,True,True,False,False,False,False,False,False,True,False
+R1271TS208_1,R1271,R1271,unclassified,unverified,qrnas,True,True,True,False,False,False,False,False,False,True,True
+R1271TS208_1,R1271,R1271,unclassified,unverified,standard,False,False,False,False,False,False,False,False,False,False,False
+R1271TS208_1,R1271,R1271,unclassified,unverified,vacuum,True,False,False,True,False,False,False,False,False,True,True
+R1271TS208_1,R1271,R1271,unclassified,unverified,obc2,True,True,True,False,False,False,False,False,False,True,False
+R1271TS267_1,R1271,R1271,deep learning,mixed neural pool,qrnas,True,False,False,True,False,False,False,False,False,True,True
+R1271TS267_1,R1271,R1271,deep learning,mixed neural pool,standard,False,False,False,False,False,False,False,False,False,True,True
+R1271TS267_1,R1271,R1271,deep learning,mixed neural pool,vacuum,True,False,False,True,False,False,False,False,False,True,True
+R1271TS267_1,R1271,R1271,deep learning,mixed neural pool,obc2,True,True,True,False,False,False,True,True,True,True,False
+R1271TS304_1,R1271,R1271,deep learning,direct neural,qrnas,True,False,False,True,False,False,False,False,False,True,True
+R1271TS304_1,R1271,R1271,deep learning,direct neural,standard,False,True,False,False,False,False,False,False,False,False,True
+R1271TS304_1,R1271,R1271,deep learning,direct neural,vacuum,True,False,False,True,False,False,False,False,False,True,True
+R1271TS304_1,R1271,R1271,deep learning,direct neural,obc2,True,True,True,False,False,False,False,False,False,True,False
+R1271TS450_1,R1271,R1271,deep learning,direct neural,qrnas,False,True,False,False,False,False,False,False,False,True,True
+R1271TS450_1,R1271,R1271,deep learning,direct neural,standard,False,False,False,False,False,False,False,False,False,True,True
+R1271TS450_1,R1271,R1271,deep learning,direct neural,vacuum,True,False,False,True,False,False,False,False,False,True,True
+R1271TS450_1,R1271,R1271,deep learning,direct neural,obc2,False,True,False,False,False,False,False,True,False,False,False
+R1288TS028_1,R1288,R1288,deep learning,direct neural,qrnas,True,False,False,True,False,False,False,False,False,True,True
+R1288TS028_1,R1288,R1288,deep learning,direct neural,standard,False,True,False,False,False,False,False,False,False,True,True
+R1288TS028_1,R1288,R1288,deep learning,direct neural,vacuum,True,False,False,True,False,False,False,False,False,True,True
+R1288TS028_1,R1288,R1288,deep learning,direct neural,obc2,True,False,False,True,False,False,False,False,False,True,True
+R1288TS052_1,R1288,R1288,deep learning,neural plus optimization,qrnas,True,False,False,True,False,False,False,False,False,True,True
+R1288TS052_1,R1288,R1288,deep learning,neural plus optimization,standard,False,False,False,False,False,False,False,False,False,True,True
+R1288TS052_1,R1288,R1288,deep learning,neural plus optimization,vacuum,True,False,False,True,False,False,False,False,False,True,True
+R1288TS052_1,R1288,R1288,deep learning,neural plus optimization,obc2,True,False,False,True,False,False,False,False,False,True,True
+R1288TS094_1,R1288,R1288,physics,SimRNA,qrnas,True,True,True,False,False,False,False,False,False,True,True
+R1288TS094_1,R1288,R1288,physics,SimRNA,standard,False,False,False,False,False,False,False,False,False,True,True
+R1288TS094_1,R1288,R1288,physics,SimRNA,vacuum,True,False,False,True,False,False,False,False,False,True,False
+R1288TS094_1,R1288,R1288,physics,SimRNA,obc2,True,True,True,False,True,True,False,False,False,False,False
+R1288TS110_1,R1288,R1288,deep learning,direct neural,qrnas,True,False,False,True,False,False,False,False,False,True,True
+R1288TS110_1,R1288,R1288,deep learning,direct neural,standard,False,True,False,False,False,False,False,False,False,False,True
+R1288TS110_1,R1288,R1288,deep learning,direct neural,vacuum,True,False,False,True,False,False,False,False,False,True,True
+R1288TS110_1,R1288,R1288,deep learning,direct neural,obc2,True,False,False,True,False,False,False,False,False,True,True
+R1288TS208_1,R1288,R1288,unclassified,unverified,qrnas,True,False,False,True,False,False,False,False,False,True,True
+R1288TS208_1,R1288,R1288,unclassified,unverified,standard,False,True,False,False,False,False,False,False,False,False,True
+R1288TS208_1,R1288,R1288,unclassified,unverified,vacuum,True,False,False,True,False,False,False,False,False,True,True
+R1288TS208_1,R1288,R1288,unclassified,unverified,obc2,True,False,False,True,False,False,False,False,False,True,True
+R1288TS267_1,R1288,R1288,deep learning,mixed neural pool,qrnas,True,True,True,False,False,False,False,False,False,True,True
+R1288TS267_1,R1288,R1288,deep learning,mixed neural pool,standard,True,False,False,True,False,False,False,False,False,True,True
+R1288TS267_1,R1288,R1288,deep learning,mixed neural pool,vacuum,True,False,False,True,False,False,False,False,False,True,True
+R1288TS267_1,R1288,R1288,deep learning,mixed neural pool,obc2,True,True,True,False,False,False,True,False,False,True,True
+R1288TS304_1,R1288,R1288,deep learning,direct neural,qrnas,True,False,False,True,False,False,False,False,False,True,True
+R1288TS304_1,R1288,R1288,deep learning,direct neural,standard,False,False,False,False,False,False,False,False,False,True,True
+R1288TS304_1,R1288,R1288,deep learning,direct neural,vacuum,True,False,False,True,False,False,False,False,False,True,True
+R1288TS304_1,R1288,R1288,deep learning,direct neural,obc2,True,False,False,True,False,False,False,False,False,True,True
+R1288TS306_1,R1288,R1288,physics,SimRNA,qrnas,True,True,True,False,False,False,False,False,False,True,True
+R1288TS306_1,R1288,R1288,physics,SimRNA,standard,False,True,False,False,False,False,False,False,False,False,True
+R1288TS306_1,R1288,R1288,physics,SimRNA,vacuum,True,False,False,True,False,False,False,False,False,True,True
+R1288TS306_1,R1288,R1288,physics,SimRNA,obc2,True,True,True,False,True,True,True,False,False,False,False
+R1288TS450_1,R1288,R1288,deep learning,direct neural,qrnas,True,True,True,False,True,True,True,False,False,False,False
+R1288TS450_1,R1288,R1288,deep learning,direct neural,standard,True,True,True,False,True,False,False,False,False,False,True
+R1288TS450_1,R1288,R1288,deep learning,direct neural,vacuum,True,True,True,False,True,True,True,False,False,False,False
+R1288TS450_1,R1288,R1288,deep learning,direct neural,obc2,True,True,True,False,True,True,True,False,False,False,False
+R1293TS028_1,R1293,R1293,deep learning,direct neural,qrnas,True,False,False,True,False,False,False,False,False,True,True
+R1293TS028_1,R1293,R1293,deep learning,direct neural,standard,True,True,True,False,True,True,False,False,False,False,False
+R1293TS028_1,R1293,R1293,deep learning,direct neural,vacuum,True,False,False,True,False,False,False,False,False,True,True
+R1293TS028_1,R1293,R1293,deep learning,direct neural,obc2,True,False,False,True,False,False,False,False,False,True,True
+R1293TS052_1,R1293,R1293,deep learning,neural plus optimization,qrnas,True,False,False,True,False,False,False,False,False,True,True
+R1293TS052_1,R1293,R1293,deep learning,neural plus optimization,standard,False,False,False,False,False,False,False,False,False,False,True
+R1293TS052_1,R1293,R1293,deep learning,neural plus optimization,vacuum,True,False,False,True,False,False,False,False,False,True,True
+R1293TS052_1,R1293,R1293,deep learning,neural plus optimization,obc2,True,True,True,False,False,False,True,True,True,True,True
+R1293TS094_1,R1293,R1293,physics,SimRNA,qrnas,True,True,True,False,False,False,False,False,False,True,True
+R1293TS094_1,R1293,R1293,physics,SimRNA,standard,False,True,False,False,False,False,False,False,False,False,True
+R1293TS094_1,R1293,R1293,physics,SimRNA,vacuum,True,False,False,True,False,False,False,False,False,True,False
+R1293TS094_1,R1293,R1293,physics,SimRNA,obc2,True,True,True,False,True,True,True,False,False,False,False
+R1293TS208_1,R1293,R1293,unclassified,unverified,qrnas,True,False,False,True,False,False,False,False,False,True,True
+R1293TS208_1,R1293,R1293,unclassified,unverified,standard,True,False,False,True,False,False,False,False,False,False,True
+R1293TS208_1,R1293,R1293,unclassified,unverified,vacuum,True,False,False,True,False,False,False,False,False,True,True
+R1293TS208_1,R1293,R1293,unclassified,unverified,obc2,True,False,False,True,False,False,False,False,False,True,True
+R1293TS267_1,R1293,R1293,deep learning,mixed neural pool,qrnas,True,False,False,True,False,False,False,False,False,True,True
+R1293TS267_1,R1293,R1293,deep learning,mixed neural pool,standard,True,False,False,True,False,False,False,False,False,True,True
+R1293TS267_1,R1293,R1293,deep learning,mixed neural pool,vacuum,True,False,False,True,False,False,False,False,False,True,True
+R1293TS267_1,R1293,R1293,deep learning,mixed neural pool,obc2,True,False,False,True,False,False,False,False,False,True,True
+R1293TS304_1,R1293,R1293,deep learning,direct neural,qrnas,True,False,False,True,False,False,False,False,False,True,True
+R1293TS304_1,R1293,R1293,deep learning,direct neural,standard,False,True,False,False,False,False,False,False,False,False,True
+R1293TS304_1,R1293,R1293,deep learning,direct neural,vacuum,False,True,False,False,False,False,False,False,False,False,False
+R1293TS304_1,R1293,R1293,deep learning,direct neural,obc2,False,True,False,False,False,False,False,False,False,False,False
+R1293TS306_1,R1293,R1293,physics,SimRNA,qrnas,True,True,True,False,False,False,False,False,False,True,True
+R1293TS306_1,R1293,R1293,physics,SimRNA,standard,False,True,False,False,False,False,False,False,False,False,False
+R1293TS306_1,R1293,R1293,physics,SimRNA,vacuum,True,False,False,True,False,False,False,False,False,True,True
+R1293TS306_1,R1293,R1293,physics,SimRNA,obc2,True,True,True,False,True,True,False,False,False,False,False
+R1293TS450_1,R1293,R1293,deep learning,direct neural,qrnas,False,True,False,False,False,False,False,False,False,True,True
+R1293TS450_1,R1293,R1293,deep learning,direct neural,standard,False,False,False,False,False,False,False,False,False,False,True
+R1293TS450_1,R1293,R1293,deep learning,direct neural,vacuum,False,False,False,False,False,False,False,False,False,True,True
+R1293TS450_1,R1293,R1293,deep learning,direct neural,obc2,False,True,False,False,False,False,False,True,False,False,False
+R1296TS052_1,R1296,RRE,deep learning,neural plus optimization,qrnas,False,True,False,False,False,False,False,False,False,True,True
+R1296TS052_1,R1296,RRE,deep learning,neural plus optimization,standard,False,True,False,False,False,False,False,False,False,False,True
+R1296TS052_1,R1296,RRE,deep learning,neural plus optimization,vacuum,False,False,False,False,False,False,False,False,False,True,True
+R1296TS052_1,R1296,RRE,deep learning,neural plus optimization,obc2,False,True,False,False,False,False,False,True,False,True,True
+R1296TS094_1,R1296,RRE,physics,SimRNA,qrnas,True,True,True,False,False,False,True,False,False,True,True
+R1296TS094_1,R1296,RRE,physics,SimRNA,standard,True,True,True,False,True,True,False,False,False,False,False
+R1296TS094_1,R1296,RRE,physics,SimRNA,vacuum,True,False,False,True,False,False,False,False,False,True,False
+R1296TS094_1,R1296,RRE,physics,SimRNA,obc2,True,True,True,False,True,True,True,False,False,False,False
+R1296TS110_1,R1296,RRE,deep learning,direct neural,qrnas,True,False,False,True,False,False,False,False,False,True,True
+R1296TS110_1,R1296,RRE,deep learning,direct neural,standard,False,False,False,False,False,False,False,False,False,False,False
+R1296TS110_1,R1296,RRE,deep learning,direct neural,vacuum,True,False,False,True,False,False,False,False,False,True,True
+R1296TS110_1,R1296,RRE,deep learning,direct neural,obc2,True,False,False,True,False,False,False,False,False,True,True
+R1296TS304_1,R1296,RRE,deep learning,direct neural,qrnas,True,False,False,True,False,False,False,False,False,True,True
+R1296TS304_1,R1296,RRE,deep learning,direct neural,standard,True,False,False,True,False,False,False,False,False,False,True
+R1296TS304_1,R1296,RRE,deep learning,direct neural,vacuum,True,False,False,True,False,False,False,False,False,True,True
+R1296TS304_1,R1296,RRE,deep learning,direct neural,obc2,True,False,False,True,False,False,False,False,False,True,True
+R1296TS306_1,R1296,RRE,physics,SimRNA,qrnas,True,True,True,False,False,False,False,False,False,True,True
+R1296TS306_1,R1296,RRE,physics,SimRNA,standard,False,True,False,False,False,False,False,False,False,False,True
+R1296TS306_1,R1296,RRE,physics,SimRNA,vacuum,True,False,False,True,False,False,False,False,False,True,False
+R1296TS306_1,R1296,RRE,physics,SimRNA,obc2,True,True,True,False,True,True,True,False,False,False,False
+R1296TS319_1,R1296,RRE,unclassified,unverified,qrnas,True,False,False,True,False,False,False,False,False,True,True
+R1296TS319_1,R1296,RRE,unclassified,unverified,standard,True,False,False,True,False,False,False,False,False,False,False
+R1296TS319_1,R1296,RRE,unclassified,unverified,vacuum,True,False,False,True,False,False,False,False,False,True,True
+R1296TS319_1,R1296,RRE,unclassified,unverified,obc2,True,False,False,True,False,False,False,False,False,True,True
+R1296TS450_1,R1296,RRE,deep learning,direct neural,qrnas,True,False,False,True,False,False,False,False,False,True,True
+R1296TS450_1,R1296,RRE,deep learning,direct neural,standard,False,True,False,False,False,False,False,False,False,True,True
+R1296TS450_1,R1296,RRE,deep learning,direct neural,vacuum,True,False,False,True,False,False,False,False,False,True,True
+R1296TS450_1,R1296,RRE,deep learning,direct neural,obc2,True,False,False,True,False,False,False,False,False,True,True
+R1296TS456_1,R1296,RRE,deep learning,neural plus optimization,qrnas,True,False,False,True,False,False,False,False,False,True,True
+R1296TS456_1,R1296,RRE,deep learning,neural plus optimization,standard,True,False,False,True,False,False,False,False,False,False,True
+R1296TS456_1,R1296,RRE,deep learning,neural plus optimization,vacuum,True,False,False,True,False,False,False,False,False,True,True
+R1296TS456_1,R1296,RRE,deep learning,neural plus optimization,obc2,True,False,False,True,False,False,False,False,False,True,True

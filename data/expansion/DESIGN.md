@@ -1,0 +1,15 @@
+# Independent-target expansion • 30 December 2026
+
+This is a local decision record after v2 and inspection of public reference metadata, before prediction on the new targets. There was no public preregistration. The original panel and inference checks retain their own denominators.
+
+## Sampling and scope
+
+The search snapshot contains 92 experimental PDB entries with one RNA polymer entity and one deposited polymer instance, released after 1 June 2023, with reported length of 20–105 residues. Select ten different nonviral RNA motifs for replication by reference properties alone. The selection is purposive and compact. Use 8ZNQ, 9JA7, 23JZ, 9HRO, 8ITS, 8K7W, 9XAL, 9LKE, 22MZ and 9MFH in this order. Each must have an unambiguous canonical sequence of 25–100 bases with all heavy atoms and continuous links in every deposited model, and either solution NMR or diffraction resolution at most 3 Å. No two share a known primary DOI. Require under 80% global edit similarity within the new panel and against each earlier challenge reference chain or RNA3D-Decoy benchmark target. Also report full-length containment and longest exact common substrings. The cutoff is a redundancy check. Older homologues, training overlap, shared folds and tertiary motifs can remain.
+
+Allow associated ligands, metals and water in the deposit. Keep only the RNA, remove any initial phosphate, retain the first conformer as the primary reference, and evaluate all other NMR conformers separately. Prediction inputs contain no reference coordinates. Omission of binding partners limits absolute accuracy comparisons. This is a new test set for this project, selected without random sampling.
+
+## Execution and analysis
+
+Generate one seed-1 unsteered Boltz-2 prediction in full float32 and one seed-1 portable CPU Chai-1 prediction per sequence. Retain the same weights, three recycles and 200 diffusion steps, no templates and no external alignment. No ranking or retries selected by accuracy. Use the existing coordinate screen, all jointly evaluable masks and both original refinement protocols. Record failures. Repeat Boltz-2 with the same seed in mixed bfloat16 as a diagnostic only. This branch is excluded from predictor summaries. The ten new targets are the analysis units. The earlier four matched RNAs are a separate discovery sample. Retain one target per paired block. No replacement based on prediction outcomes.
+
+The two original QRNAS endpoints are lower clashscore and higher unscreened lDDT, evaluated separately by predictor. Report exact binomial intervals as descriptive small-sample uncertainty conditional on treating selected targets as independent. Report all ties, changes beyond ±0.005, RMSD and INF, angle-outlier change and change in continuous angle error. The planned directional replication check is a decrease in angle outliers after mixed-precision Boltz-2 paired with an increase after full precision, on the same RNA. Show individual outcomes, raw counts, first-reference and ensemble results. Do not equate release date with absence of training overlap or a directional change with biological significance.

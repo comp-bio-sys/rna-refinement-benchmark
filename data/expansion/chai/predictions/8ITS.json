@@ -1,0 +1,146 @@
+{
+  "platform": "macOS-15.3.1-arm64-arm-64bit",
+  "python": "3.12.16",
+  "torch": "2.6.0",
+  "chai_lab": "0.6.1",
+  "source_sha256": "54e9f886a3c7b70540e068b76f185da737da550950d39b0385c75bd107f57e97",
+  "cuda_available": false,
+  "cpu_threads": 4,
+  "input_sha256": "766a3755e076c8465312e025c07652036e4a7fdfbba0e8ec632568046b256d09",
+  "input_length": 46,
+  "options": {
+    "use_esm_embeddings": false,
+    "use_msa_server": false,
+    "msa_directory": null,
+    "constraint_path": null,
+    "use_templates_server": false,
+    "template_hits_path": null,
+    "recycle_msa_subsample": 0,
+    "num_trunk_recycles": 3,
+    "num_diffn_timesteps": 200,
+    "num_diffn_samples": 1,
+    "num_trunk_samples": 1,
+    "seed": 1,
+    "device": "cpu",
+    "low_memory": true
+  },
+  "inference_seconds": 279.9561912911013,
+  "cif_sha256": "c64b28c088ab0476bd44f67f38fab422f7919adb134acd9ab2326e63d076934f",
+  "aggregate_score": 0.09515713900327682,
+  "mean_predicted_lddt": 0.8584681749343872,
+  "cpu_portability": {
+    "empty_msa_rows": 1,
+    "token_crop": 256,
+    "gemm_input": "bfloat16",
+    "gemm_compute": "float32",
+    "gemm_return": "bfloat16",
+    "calls": {
+      "aten.addmm.default": 28,
+      "aten.mm.default": 2703,
+      "aten.bmm.default": 1326,
+      "original_attention": 2917,
+      "compact_msa_transition_two_chunks": 9,
+      "msa_transition_128_token_chunks": 3,
+      "valid_token_attention": 164
+    },
+    "attention_shapes": {
+      "((4, 184, 32, 32), (4, 184, 128, 32), (4, 184, 32, 128))": "dense",
+      "((4, 64, 64, 32), (4, 64, 64, 32), (4, 1, 64, 64))": "dense",
+      "((4, 64, 64, 64), (4, 64, 64, 64), (4, 1, 64, 64))": "dense",
+      "((1, 16, 64, 24), (1, 16, 64, 24), (1, 16, 64, 64))": "dense",
+      "((4, 256, 256, 32), (4, 256, 256, 32), (4, 1, 256, 256))": "dense",
+      "((4, 256, 256, 64), (4, 256, 256, 64), (4, 1, 256, 256))": "token square",
+      "((1, 16, 256, 24), (1, 16, 256, 24), (1, 16, 256, 256))": "token square",
+      "((4, 46, 32, 32), (4, 46, 128, 32), (4, 46, 32, 128))": "dense"
+    },
+    "attention_checks": {
+      "((4, 256, 256, 64), (4, 256, 256, 64), (4, 1, 256, 256))": {
+        "valid_elements": 541696,
+        "max_absolute": 0.0,
+        "exact_fraction": 1.0,
+        "relative_l2": 0.0
+      },
+      "((1, 16, 256, 24), (1, 16, 256, 24), (1, 16, 256, 256))": {
+        "valid_elements": 17664,
+        "max_absolute": 0.0,
+        "exact_fraction": 1.0,
+        "relative_l2": 0.0
+      }
+    },
+    "code_sha256": {
+      "chai_infer.py": "1850346d8b1ea0f3cb292e7788f32c2a5eb1e2ac1eb8e88a8826d039a8fdb3f5",
+      "chai_compact_infer.py": "b65bc19667b0d2c0f3f5c0d4fb1d7ad3103c535544f4567656d0d66ce8391c0c",
+      "chai_compact.py": "66840205b635cd02da8b050575cb41dac834b78b80f0b3b919f342889865b43a",
+      "chai_cpu.py": "d935d6a9547382b0466825cc1e6d6f47bd8097bae54c96d45d29a5a7c1ab5ff5",
+      "chai_masked.py": "3a5dd8865373347f719003b309fc73f174800816e6a493bbb16b9c3f7ef47719"
+    },
+    "blocks": {
+      "tokens": 64,
+      "atoms": 1472,
+      "checks": {
+        "trunk": [
+          {
+            "n_elements": 17664,
+            "exact_fraction": 1.0,
+            "relative_l2": 0.0,
+            "mean_abs": 0.0,
+            "max_abs": 0.0
+          },
+          {
+            "n_elements": 541696,
+            "exact_fraction": 1.0,
+            "relative_l2": 0.0,
+            "mean_abs": 0.0,
+            "max_abs": 0.0
+          }
+        ],
+        "diffusion": [
+          {
+            "n_elements": 2979,
+            "exact_fraction": 1.0,
+            "relative_l2": 0.0,
+            "mean_abs": 0.0,
+            "max_abs": 0.0
+          }
+        ]
+      },
+      "disabled": [],
+      "reasons": {},
+      "used_calls": {
+        "trunk": 2,
+        "diffusion": 397
+      },
+      "threshold_relative_l2": 0.005
+    }
+  },
+  "model_id": "LOCAL_C1_8ITS",
+  "reference_id": "8ITS",
+  "wall_seconds": 284.1605663340306,
+  "runner_sha256": "b65bc19667b0d2c0f3f5c0d4fb1d7ad3103c535544f4567656d0d66ce8391c0c",
+  "asset_sha256": {
+    "feature_embedding.pt": "58600fb282827ee105b4bf33845c2eb2dce2a7d2ba7582951f76c9290c66c019",
+    "bond_loss_input_proj.pt": "98f3b2e415d11e460a684cdbfc213ca80447308022b1953cc5326ad468948851",
+    "token_embedder.pt": "60cada19fd9c77d8298131a00368d162b6bc7d3c836dd36c715db04d21f7bbde",
+    "confidence_head.pt": "82a4ac9f934fdd0e73870150f508cecbe010c1383234bdadcaa70d57323deb6b",
+    "conformers_v1.apkl": "f2161256b565bbd84198da8b3e3d3978ae2f179f778d0995cd135c4c0c57c41f",
+    "trunk.pt": "b7a08e104455f76491088a5eeaea9bb95a08168c48969b0b892971346e51ccbc",
+    "diffusion_module.pt": "bd77cf4095ad6b8a4eae7e390d01d24be1ebd819922ca3f28e8744f9945c9cad"
+  },
+  "scores_sha256": "ca0471095e2e021872e06ab1160bb01099c5b1357a1c82fa61ca3c6d35b79814",
+  "output_sha256": "c64b28c088ab0476bd44f67f38fab422f7919adb134acd9ab2326e63d076934f",
+  "seed": 1,
+  "input_sequence": "GGGAGUUAGACUCGCGAAAGCGAGGAACUGCGAAAGCAGUACUUCC",
+  "targets_sha256": "6413136ac14dc62870136bbec01459d23bc09c20d4c3ecd0920bb23d3aefe2be",
+  "log_sha256": "5e3a3d6004a3f67db1939420cdcaf5523eecd17d252d20c07cfc5ae51f282c7d",
+  "order": 5,
+  "command": [
+    "PROJECT/tools/chai/venv/bin/python",
+    "-B",
+    "-u",
+    "PROJECT/src/chai_compact_infer.py",
+    "PROJECT/data/expansion/chai/inputs/8ITS.fasta",
+    "PROJECT/work/expand_chai/8ITS_1798588648433021000",
+    "cpu",
+    "1"
+  ]
+}

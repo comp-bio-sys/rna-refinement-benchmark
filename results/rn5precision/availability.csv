@@ -1,0 +1,3 @@
+seed,condition,before,qrnas_attempted,qrnas_observed,qrnas_missing,openmm_attempted,openmm_observed,openmm_missing
+2,boltz_mixed_bf16,5,5,5,0,5,5,0
+2,all,5,5,5,0,5,5,0

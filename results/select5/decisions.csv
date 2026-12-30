@@ -1,0 +1,48 @@
+code,length,family,pre_exposure_eligible,prior_global_max,exclusion,tier,selected
+12CI,82,Dopamine DGR aptamer,1,0.5731707317073171,,primary,1
+12CJ,77,Dopamine DGR aptamer,1,0.5454545454545454,lower_priority_same_family,rejected,0
+8HZE,35,Clivia fluorescent aptamer,1,0.5869565217391304,,primary,1
+8HZF,35,Clivia fluorescent aptamer,1,0.5869565217391304,lower_priority_same_family,rejected,0
+8HZJ,35,Clivia fluorescent aptamer,1,0.5869565217391304,lower_priority_same_family,rejected,0
+8HZK,36,Clivia fluorescent aptamer,1,0.6086956521739131,lower_priority_same_family,rejected,0
+8HZL,84,Clivia fluorescent aptamer,1,0.5357142857142857,lower_priority_same_family,rejected,0
+8HZM,35,Clivia fluorescent aptamer,1,0.5869565217391304,lower_priority_same_family,rejected,0
+8K0Y,56,MALAT1 mascRNA,0,,no_complete_canonical_chain,rejected,0
+8K1E,58,NEAT1 menRNA,0,,no_complete_canonical_chain,rejected,0
+8K2Z,57,MALAT1 mascRNA,1,0.5789473684210527,seed_80_90,rejected,0
+8K30,56,MALAT1 mascRNA,0,,no_complete_canonical_chain,rejected,0
+8Q4O,23,Human TYK2 quadruplex,1,0.5666666666666667,historical_local80,rejected,0
+8Q6N,46,Xanthine-I switch,1,0.9782608695652174,prior_sequence|prior_xanthine_I_family|historical_global_or_exact|historical_local80|historical_family|seed_80_90,rejected,0
+8TNS,24,Poly(UG) quadruplex,1,0.5135135135135135,historical_global_or_exact|historical_local80|seed_80_90,rejected,0
+8U5J,36,Mango fluorescent aptamer,0,,no_complete_canonical_chain|prior_Mango_family,rejected,0
+8U5K,36,Mango fluorescent aptamer,0,,no_complete_canonical_chain|prior_Mango_family,rejected,0
+8U5P,36,Mango fluorescent aptamer,1,0.6111111111111112,prior_Mango_family|historical_global_or_exact|historical_local80,rejected,0
+8U5R,36,Mango fluorescent aptamer,1,0.5833333333333333,prior_Mango_family|historical_global_or_exact|historical_local80,rejected,0
+8U5T,36,Mango fluorescent aptamer,1,0.5833333333333333,prior_Mango_family|historical_global_or_exact|historical_local80,rejected,0
+8U5Z,36,Mango fluorescent aptamer,1,0.5833333333333333,prior_Mango_family|historical_global_or_exact|historical_local80,rejected,0
+8V1H,75,MALAT1 mascRNA,0,,no_complete_canonical_chain,rejected,0
+8V1I,57,MALAT1 mascRNA,0,,no_complete_canonical_chain,rejected,0
+8VT5,60,NEAT1 menRNA,0,,no_complete_canonical_chain,rejected,0
+8VXZ,36,Mango fluorescent aptamer,1,0.6111111111111112,prior_Mango_family|historical_global_or_exact|historical_local80,rejected,0
+8YAM,33,Class I preQ1 switch,0,,no_complete_canonical_chain,rejected,0
+8YAN,33,Class I preQ1 switch,0,,no_complete_canonical_chain,rejected,0
+9EBP,81,YjdF switch,1,0.5555555555555556,lower_priority_same_family,rejected,0
+9EBV,81,YjdF switch,1,0.5555555555555556,,primary,1
+9FN2,58,Synthetic SAMURI model,0,,no_complete_canonical_chain,rejected,0
+9FN3,58,Synthetic SAMURI model,0,,no_complete_canonical_chain,rejected,0
+9G4Q,52,Salivarius-1 motif,0,,no_complete_canonical_chain,rejected,0
+9HRD,68,Class V GTP aptamer,0,,no_complete_canonical_chain,rejected,0
+9HRF,70,Class V GTP aptamer,1,0.5285714285714286,,primary,1
+9HRG,68,Class V GTP aptamer,1,0.5441176470588236,lower_priority_same_family,rejected,0
+9IWF,69,Xanthine-II switch,1,0.8428571428571429,prior_sequence|prior_RF00167_family|historical_family|R_SIM_proxy,rejected,0
+9IWG,69,Xanthine-II switch,1,0.8571428571428572,prior_sequence|prior_RF00167_family|historical_family|R_SIM_proxy,rejected,0
+9LKU,65,Synthetic dG-III switch,0,,no_complete_canonical_chain,rejected,0
+9LKV,73,Synthetic dG-III switch,0,,no_complete_canonical_chain,rejected,0
+9LKW,65,Synthetic dG-III switch,0,,no_complete_canonical_chain,rejected,0
+9M69,42,Synthetic xanthine aptamer,0,,no_complete_canonical_chain,rejected,0
+9M6A,42,Synthetic xanthine aptamer,0,,no_complete_canonical_chain,rejected,0
+9M6B,42,Synthetic xanthine aptamer,1,0.5517241379310345,,conditional_assembly,1
+9M6C,32,Synthetic xanthine aptamer,0,,no_complete_canonical_chain,rejected,0
+9M6D,42,Synthetic xanthine aptamer,0,,no_complete_canonical_chain,rejected,0
+9M6E,42,Synthetic xanthine aptamer,0,,no_complete_canonical_chain,rejected,0
+9UW0,65,Synthetic dG-III switch,0,,no_complete_canonical_chain,rejected,0

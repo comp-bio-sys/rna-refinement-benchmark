@@ -1,0 +1,13 @@
+protocol,metric,mapped,fixed,introduced
+QRNAS,bond,127595,4130,2745
+QRNAS,angle,182234,5626,14747
+QRNAS,suite,9005,362,386
+QRNAS,pucker,9059,168,428
+OpenMM,bond,127594,3600,4015
+OpenMM,angle,182232,5842,22114
+OpenMM,suite,9004,577,1261
+OpenMM,pucker,9060,194,377
+Modern,bond,38314,286,221
+Modern,angle,54718,82,2698
+Modern,suite,2696,14,54
+Modern,pucker,2753,0,45

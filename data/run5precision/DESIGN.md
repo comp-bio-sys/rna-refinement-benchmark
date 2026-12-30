@@ -1,0 +1,5 @@
+# Prospective replication of the diagnostic arm
+
+The five previously screened targets are 8ZNQ, 23JZ, 9HRO, 8ITS and 9XAL. Repeat the seed-1 CPU bfloat16 diagnostic with seed 2 using the existing Boltz-2 2.2.1 unsteered structure runner, three recycles, one sample, 200 diffusion steps, no templates and no external alignment. Compare with already frozen float32 predictions at the same seed. The seed-1 results and earlier full-precision predictions were known before this decision.
+
+The diagnostic is successful for a target if accelerated 50-step QRNAS lowers the angle-outlier fraction in mixed precision and raises it in full precision. Count the joint event separately by seed and on both seeds. Compare starting and ending absolute geometry, continuous angle errors, clashscore and unscreened lDDT. Also test standard-limit QRNAS and restrained vacuum OpenMM. Retain all failures and excluded cases. The diagnostic probes a known CPU implementation effect. It contributes no independent targets and does not enter the principal headline comparison.

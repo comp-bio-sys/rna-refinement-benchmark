@@ -1,0 +1,89 @@
+{
+  "branch": "precision",
+  "entry_point_sha256": "c62f9f50fc799e8dd864d42a5cca954bfb8d6858c790ef84f976ae0ba417c635",
+  "id": "XB_8ZNQ_s2_bf16",
+  "reference_id": "8ZNQ",
+  "model": "Boltz-2",
+  "boltz": "2.2.1",
+  "sequence": "ACCGUGACGGGCCUUUUGGCUAUACGCGGU",
+  "input_sha256": "793b1f1616c0d49d51a495d8a89ba9a79cfc56f16990cc80a8ff64b559b9d48d",
+  "output_sha256": "df1fc99bb4b02548c489e4320ab37838f3e461b80711dc82b52b152485935edd",
+  "atoms": 638,
+  "wall_seconds": 97.21839920803905,
+  "platform": "macOS-15.3.1-arm64-arm-64bit",
+  "cli": [
+    "PROJECT/tools/local_boltz/venv/bin/python",
+    "-B",
+    "-u",
+    "PROJECT/src/replicate_boltz_infer.py",
+    "PROJECT/data/run5precision/boltz/inputs/8ZNQ.yaml"
+  ],
+  "asset_sha256": {
+    "boltz2_conf.ckpt": "090e82ac8c92f5e943fa1b39e7410a44027bea7243c0bbb3caa67a77fc1428e1",
+    "mols.tar": "39e076d96dbec6b4e86982bbda16f3a53a2a60c9bdc17828d88f6f9a0c7d1fd7"
+  },
+  "structure_api_sha256": "748ddfbecca2ca558df4c139e97a2d0a783d00edd634cefba5a6093632729f37",
+  "recycling_steps": 3,
+  "sampling_steps": 200,
+  "diffusion_samples": 1,
+  "seed": 2,
+  "precision": "bf16-mixed",
+  "step_scale": 1.5,
+  "device": "cpu",
+  "threads": 2,
+  "steering": false,
+  "msa_server": false,
+  "input_record": {
+    "id": "8ZNQ",
+    "structure": {
+      "resolution": null,
+      "method": null,
+      "deposited": null,
+      "released": null,
+      "revised": null,
+      "num_chains": 1,
+      "num_interfaces": null,
+      "pH": null,
+      "temperature": null
+    },
+    "chains": [
+      {
+        "chain_id": 0,
+        "chain_name": "A",
+        "mol_type": 2,
+        "cluster_id": -1,
+        "msa_id": -1,
+        "num_residues": 30,
+        "valid": true,
+        "entity_id": 0
+      }
+    ],
+    "interfaces": [],
+    "inference_options": {
+      "pocket_constraints": [],
+      "contact_constraints": []
+    },
+    "templates": [],
+    "md": null,
+    "affinity": null
+  },
+  "confidence": {
+    "confidence_score": 0.6616416573524475,
+    "ptm": 0.42317333817481995,
+    "iptm": 0.0,
+    "ligand_iptm": 0.0,
+    "protein_iptm": 0.0,
+    "complex_plddt": 0.7212586998939514,
+    "complex_iplddt": 0.7212586998939514,
+    "complex_pde": 0.4226168096065521,
+    "complex_ipde": 0.0,
+    "chains_ptm": {
+      "0": 0.42317333817481995
+    },
+    "pair_chains_iptm": {
+      "0": {
+        "0": 0.42317333817481995
+      }
+    }
+  }
+}

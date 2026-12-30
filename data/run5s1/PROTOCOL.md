@@ -1,0 +1,30 @@
+# Extension of the RNA benchmark, 30 December 2026
+
+This internal protocol follows inspection of the original ten-target study, with its five lower-exposure targets. A separate seed-2 precision diagnostic on the five old targets is underway. No new-target inference has been run at this decision point. No public registration is claimed. The selection log and fixed identifier list will precede all new-target predictions.
+
+## Main question
+
+For each predictor separately, does short accelerated QRNAS optimization decrease the normalized all-atom clashscore more frequently than it improves unscreened lDDT? The new targets form a separate prospective replication of a finding first seen on challenge predictions. The earlier, retrospectively filtered five targets are secondary. Distinct seeds, conformers, methods and repeated chains do not add independent targets. No replacement based on model performance.
+
+## Inputs and production
+
+Select additional nonviral, nonpathogenic short RNA examples with well-defined canonical atom sets and complete matched reference conformers. Use the existing structural training release boundaries and the union of the v4 historical sequence and family flags. Record all exclusions, including a separate label for short targets or multiple equivalent copies if included. The unit is a single prespecified RNA chain per target. Select by reference criteria only. Bear in mind possible dependence on omitted ligands, alternate conformers, oligomers and crystal packing.
+
+For each selected RNA generate one structure per seed (1, 2) and predictor. Use the original release's float32 Boltz-2 2.2.1 and portable CPU Chai-1 implementation, identical frozen weights, three recycles, 200 diffusion steps, one sample, no templates, steering, external alignment or selection by confidence. Preserve every attempt and its identifier. Technical restart after an execution failure is allowed only with identical input, parameters and seed. Never retry because of geometry or accuracy.
+
+Use the same canonical heavy-atom masks before and after each intervention. Keep a linked attempt ledger even if model screening or optimization fails. Accelerated QRNAS uses 50 steps, enlarged search limits and no electrostatics. Controls use 50 standard-limit QRNAS steps with electrostatics enabled and restrained RNA.OL3 OpenMM minimization in vacuum or implicit OBC2. Limit CPU threads before importing OpenMM, including during hydrogen placement, and use deterministic forces and seed 120126 for preparation. Save first failures separately. Do not equate finite output with convergence. The mixed-precision seed-2 control on old RNAs is evaluated separately.
+
+## Estimands and diagnostics
+
+For each target average changes across seeds before counting favorable outcomes. Separate lower normalized clashscore, lower raw count, higher unscreened fixed-label lDDT and joint improvement. Count ties separately and require both seeds for the two-seed mean. Report seed-specific directions, gains at both seeds, losses at both, magnitude, uncertainty and observed initial and final values. Show the difference in improvement fractions and the discordant counts. Give two-sided exact sign tests for discordant indicators under exchangeability conditional on discordance, separately for both predictors with Holm correction across those two tests. Report small-sample intervals as descriptive and avoid inferring population prevalence from this targeted screen. If failures occur, bound missing indicator contrasts by allowing both directions. No other significance claims.
+
+Use first conformer as primary and all available NMR conformers for sensitivity. Consider 0.005 lDDT an analysis threshold, without clinical or biological calibration. Also assess the ±0.001 threshold, alternate phosphate and sequence-distance definitions, rounding perturbations, native RNAdvisor/OpenStructure scoring, full-atom RMSD, interaction network fidelity, covalent and backbone outliers, independent integer-distance and quaternion calculations, and the historical clash implementation. Compare with keeping the unrefined structure and always accepting optimization. Quantify a conditional gain contrast only when both groups are present. Report the two-seed, unfiltered original ten separately.
+
+Interpretation is restricted to the selected sequences and local CPU settings. The known archive release dates, absence of a close public sequence and absence of an Rfam flag do not prove absence from training, structural novelty, or statistical independence.
+
+## Decision after reference screening and before generation
+
+Four additions constitute the primary test set. They are 8HZE, 9HRF, 9EBV and 12CI. An entry with an uncertain oligomeric state, 9M6B, is retained as a fifth, conditional case. It does not enter the two primary tests. The Clivia study describes a monomer in solution despite a dimeric assembly label for 8HZE. Also show the three entries left after dropping both dimer-labelled cases. Test omission of 9EBV, whose terminal GDP requires loss of the 5′ phosphates for the canonical mask. Do not select among equivalent structures or alternate sites on the basis of agreement with a prediction. Use the complete chain in lexical order and use the major alternate label. A second analysis includes all five additions. The descriptive combined sets add the five earlier lower-exposure targets to each of the four- and five-case panels. None of the 20–24-nt candidates passed the historical-exposure filters. 
+
+The primary tests have low resolution with four targets. Even four discordant pairs in one direction give a two-sided exact P of 0.125 before correction. Therefore inference focuses on paired effects and uncertainty, including for negative results. Report results against always keeping or always refining each prediction, as well as an equal-count randomized choice within target. The original prediction set and its source-weight sensitivity analysis were already known before locking this decision.
+

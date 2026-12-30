@@ -1,0 +1,5 @@
+id,pool,target,block,protocol,historical_delta,current_delta,historical_display_delta,d_lddt,historical_sign,current_sign,strict_reversal,tie_disagreement,display_sign_change,historical_joint,current_joint
+PZ35_Dfold2_1,RNA-Puzzles,PZ35,PZ35,qrnas,-1.3580805794477158,0.45269352648257133,-1.36,0.00012407868014513435,-1,1,1,0,0,1,0
+PZ25_Xiao_1,RNA-Puzzles,PZ25,PZ25,qrnas,-0.45207956600361676,0.9041591320072335,-0.45,0.00010097746183046485,-1,1,1,0,0,1,0
+PZ37_Chen_1,RNA-Puzzles,PZ37,PZ37,vacuum,1.5290519877675843,-0.509683995922528,1.53,-0.017704782908953165,1,-1,1,0,0,0,0
+PZ25_Xiao_1,RNA-Puzzles,PZ25,PZ25,vacuum,0.9041591320072335,-0.45207956600361676,0.91,-0.019478552387107273,1,-1,1,0,0,0,0

@@ -1,0 +1,13 @@
+.DS_Store
+*.py[cod]
+__pycache__/
+.venv/
+.env
+.env.*
+*.log
+*.zip
+*.ckpt
+*.safetensors
+/work/
+/tools/
+/article/

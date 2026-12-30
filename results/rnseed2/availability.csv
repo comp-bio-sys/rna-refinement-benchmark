@@ -1,0 +1,4 @@
+seed,condition,before,qrnas_attempted,qrnas_observed,qrnas_missing,openmm_attempted,openmm_observed,openmm_missing
+2,boltz_full_fp32,10,10,10,0,10,10,0
+2,chai_portable,10,10,10,0,10,10,0
+2,all,20,20,20,0,20,20,0

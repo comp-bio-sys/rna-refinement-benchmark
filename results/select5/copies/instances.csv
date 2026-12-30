@@ -1,0 +1,10 @@
+code,copy_id,role,chain,alternate_U44,length,reference_path,sha256,n_atoms,lddt_to_locked,rmsd_to_locked_A,close_nonadjacent_pairs_lt2A,min_nonadjacent_A,GDP1_O6_C80_N4_A
+8HZE,8HZE_A,locked,A,,35,results/select5/copies/references/8HZE_A.pdb,2b716449a7cbe511a4a4683243638e081afc20c9b013d7532c6772743607eb99,747,1.0,0,0,2.4490768,
+8HZE,8HZE_B,other_copy,B,,35,results/select5/copies/references/8HZE_B.pdb,15426f06e7907bd81a77fa85d93862eab0b06e764b372e4c83896fc8f7f7047d,747,0.952420012121,1.6352783,0,>=2.5,
+9M6B,9M6B_D,locked,D,,42,results/select5/copies/references/9M6B_D.pdb,150d376dd0ffe5a2f83945e7f76abea2ae2c452ee601996d170045cd5439e621,890,1.0,0,0,>=2.5,
+9HRF,9HRF_A_U44A,locked,A,A,70,results/select5/copies/references/9HRF_A_U44A.pdb,383f96a6fba3f0fac51b0c6946945e67d25c9e06c86e940ec0e76bed3bcd4e1e,1498,1.0,0,0,>=2.5,
+9HRF,9HRF_A_U44B,minor_site,A,B,70,results/select5/copies/references/9HRF_A_U44B.pdb,e6babd69bca41fb1e1e826318a3b758132f58fe9e64fa7a72c66e8c7915409ee,1498,0.999371842434,0.1439783,0,>=2.5,
+9EBV,9EBV_A,locked,A,,81,results/select5/copies/references/9EBV_A.pdb,650bae2c105372acede3d0ac367e1363f978f0416209bcdf52f19c89a4c51e15,1730,1.0,0,1,1.3104392,1.3104392
+9EBV,9EBV_M,other_copy,M,,81,results/select5/copies/references/9EBV_M.pdb,a2def82063145ff3f31fa418470daab039078a1c0f57b739f2e2665b1b9ef1a3,1730,0.929761899743,1.7741199,0,2.0737767,3.2086969
+12CI,12CI_A,locked,A,,82,results/select5/copies/references/12CI_A.pdb,d68a2a225eab675760df654e096616a3a0a6f535c6d49df76b68540b9ded5c71,1746,1.0,0,0,2.3214971,
+12CI,12CI_B,other_copy,B,,82,results/select5/copies/references/12CI_B.pdb,bb65f1440c18ba1a298fcf2f6bcd56665dcd4ab6dfed66c79765e109570f05d9,1746,0.914961636829,1.4855186,0,2.3058131,

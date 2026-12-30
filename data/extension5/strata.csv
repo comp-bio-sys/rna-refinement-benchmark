@@ -1,0 +1,6 @@
+code,primary,conditional,strict_eligible,source_chain,copies,pdb_dimer,evidence_for_monomer,alternate,alternate_sites,terminal_adjustment,terminal_source,early_deposition,short_extension
+8HZE,1,0,0,A,2,1,publication,0,,0,,1,0
+9M6B,0,1,0,D,4,1,unconfirmed,0,,0,,0,0
+9HRF,1,0,0,A,1,0,PDB assembly,1,44=A@0.569,0,,0,0
+9EBV,1,0,0,A,2,0,PDB assembly,0,,1,GDP,0,0
+12CI,1,0,0,A,2,0,PDB assembly,0,,0,,0,0

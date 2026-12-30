@@ -1,0 +1,12 @@
+{
+  "model": "chai",
+  "code": "12CI",
+  "seed": 2,
+  "byte_identity": true,
+  "original_sha256": "897a569cfa2c7dae7fba30c4f48d4f1d15e92ea51b1738bcca5045e8e5fa8fa5",
+  "atoms": 1749,
+  "different_atoms": 0,
+  "raw_max_A": 0.0,
+  "raw_rms_A": 0.0,
+  "fit_rms_A": 7.505543353045855e-15
+}

@@ -1,0 +1,15 @@
+# Additional reference lock before prediction
+
+30 December 2026. This is a local decision record, without independent time stamping. The selection follows review of the earlier study and reference metadata. None of these five entries had been predicted in this project at selection. No predictions or refinement outcomes enter this rule.
+
+Screen the original 92 deposits and the wider public RCSB query for one RNA polymer entity and no other polymers, allowing repeated copies. The query covers 20–120 residues and releases after 1 June 2023. Restrict to reviewed benign, nonviral sources and 25–100 bases for the main analysis. Check 20–24 separately. Require solution NMR or diffraction at ≤3 Å, a complete canonical RNA chain in all models and links ≤4 Å. The first complete author chain in lexicographic order is used. Retain the single highest mean occupancy alternate label per residue, with lexical ties. Removal of terminal phosphates from a 5′ GDP/GTP is flagged and allowed only if the resulting G is atom-complete. No nucleotide or missing coordinate is imputed.
+
+Exclude previous study publications and motifs and require distinct sources within this extension. Remove any previous study overlap or historical PDB global edit similarity, exact query substring coverage or gapped local identity and paired coverage ≥80%, following the v4 screens. Remove hits to Rfam 14.9 families with pre-cutoff structural exemplars and Rfam seed matches with paired coverage ≥80% and identity ≥90%. Historical eligibility is a proxy only. Check the R-SIM public menu separately. Resolve duplicate candidate families by preferring PDB monomeric assembly assignments, then no GDP/GTP adjustment, then shorter length, better resolution and lexical PDB code. Order subjects by length then accession. No replacements after inference.
+
+* 8HZE A, Clivia aptamer. The deposition labels a dimer. The [primary report](https://doi.org/10.1038/s41589-024-01633-1) describes a monomer with minor packing contacts. Include with an assembly flag.
+* 9M6B D, synthetic xanthine/guanine aptamer. The deposition labels a dimer and has no article DOI. Only D is complete. Treat solely as a conditional additional case, excluded from the primary tier. Intrachain pairing alone cannot establish biological independence.
+* 9HRF A, Class V GTP aptamer. Select the higher-occupancy alternate A at U44.
+* 9EBV A, yjdF riboswitch. Remove terminal GDP phosphates at position 1, preserving all canonical G sites. Its Rfam assignment lacks historical structure links under the frozen rule.
+* 12CI A, dopamine-binding DGR-1A aptamer. Two author-designated monomers, both complete.
+
+The main four and the conditional fifth must remain distinguishable. Prespecified sensitivities omit both dimer-labelled entries, the 5′ normalization, or the alternate-site case. The unqualified subset additionally requires one deposited copy, no alternate locations, no terminal polyphosphate normalization and a PDB monomer assignment. Report empty subsets. Alternative complete chains are reference sensitivities, never extra independent targets.
